@@ -1,0 +1,35 @@
+from typing import Callable, Optional
+
+from playwright.sync_api import Page
+from pages.base_page import BasePage
+from pages._toggle_mixin import ToggleMixin
+from utils.logger import AutoLogger
+
+
+class DoorsPage(BasePage, ToggleMixin):
+    """Validates door open/close toggle."""
+
+    def __init__(self, driver: Page, logger: AutoLogger) -> None:
+        super().__init__(driver, logger)
+
+    _SELECTORS = [
+        "button.interaction__doors-btn",
+        "button.interaction__door-btn",
+        "button[class*='doors']",
+        "button[class*='door']",
+        "[data-interaction='doors']",
+        "[data-action='toggle-doors']",
+        ".doors-toggle",
+        ".door-toggle",
+    ]
+
+    def validate(self, variant: str = "",
+                 on_active: Optional[Callable[[], None]] = None) -> dict:
+        return self.validate_toggle(
+            module_name="DOORS",
+            selector=self._SELECTORS,
+            off_tooltip="Open Door",
+            on_tooltip="Close Door",
+            variant=variant,
+            on_active=on_active,
+        )

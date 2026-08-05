@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mock Configurator — UCIP Real-World Validation Fixture (Tier 3)</title>
+<style>
+  body { font-family: sans-serif; margin: 0; padding: 0; }
+  nav.site-header { background: #222; color: #fff; padding: 12px 20px; position: relative; }
+  nav.site-header a { color: #fff; margin-right: 16px; text-decoration: none; }
+  .nav-dropdown { display: inline-block; position: relative; }
+  .nav-submenu { display: none; position: absolute; top: 100%; left: 0; background: #333; padding: 8px; }
+  .nav-dropdown:hover .nav-submenu { display: block; }
+  section { padding: 20px; border-bottom: 1px solid #ddd; }
+  .trim-card, .color-swatch, .related-card { display: inline-block; padding: 14px 18px; margin: 6px; border: 2px solid #ccc;
+    border-radius: 6px; cursor: pointer; user-select: none; }
+  .trim-card.selected, .color-swatch.selected, .related-card.selected { border-color: #2a6; font-weight: bold; }
+  .color-swatch { width: 40px; height: 40px; border-radius: 50%; padding: 0; }
+  #door-toggle, #window-toggle, #mirror-toggle, #light-toggle { padding: 10px 18px; font-size: 14px; cursor: pointer; margin-right: 8px; }
+  #door-toggle.active, #window-toggle.active, #mirror-toggle.active, #light-toggle.active { background: #2a6; color: #fff; }
+  #spec-panel { background: #f7f7f7; padding: 16px 20px; }
+
+  /* MSIL-pattern structural conventions (see comments at each section for
+     why these exist): purely presentational rules, no engine logic here. */
+  .color__selector .arrow-icon { cursor: pointer; display: inline-block; padding: 8px 12px; border: 1px solid #999; }
+  label.color-radio { display: block; padding: 6px 10px; cursor: pointer; }
+  label.color-radio.selected { font-weight: bold; color: #2a6; }
+  button.down-arrow-btn { margin-top: 8px; }
+  button.interaction__picture-btn, button.interaction__int-btn, button.interaction__ext-btn { padding: 8px 14px; cursor: pointer; }
+  div.card { display: inline-block; padding: 12px 16px; margin: 4px; border: 2px solid #ccc; cursor: pointer; }
+  div.card.active { border-color: #2a6; font-weight: bold; }
+  .switch-btn { padding: 8px 14px; cursor: pointer; }
+  #hotspot-mystery { width: 14px; height: 14px; border-radius: 50%; background: #999; display: inline-block; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- Site chrome — deliberately excluded from picker scoring by
+     discovery/generic_variant_scanner.py's isChrome() check via
+     discovery/region_segmenter.py's CHROME_SELECTOR. Elaborated with a
+     hover submenu to add DOM/navigation complexity beyond the original
+     flat nav. -->
+<nav class="site-header">
+  <a href="#">Home</a>
+  <div class="nav-dropdown">
+    <a href="#">Models</a>
+    <div class="nav-submenu">
+      <a href="#">SUV</a><a href="#">Sedan</a><a href="#">Hatchback</a>
+    </div>
+  </div>
+  <a href="#">Support</a><a href="#">Dealers</a>
+</nav>
+
+<!-- Generic trim/variant picker: repeated clickable divs, no MSIL-specific
+     classes, with a nearby heading ("Select Trim") supplying the keyword
+     signal generic_variant_scanner.py looks for. -->
+<section id="trim-section">
+  <h2>Select Trim</h2>
+  <div class="trim-card" data-trim="Base">Base</div>
+  <div class="trim-card" data-trim="Sport">Sport</div>
+  <div class="trim-card" data-trim="Premium">Premium</div>
+</section>
+
+<!-- Generic color picker: same repeated-cluster shape, different keyword
+     context, so it scores as a distinct cluster from the trim picker. This
+     is the "genuine positive control" for cross-capability wiring (see the
+     mixed-interaction comment in the script below) — kept exactly as
+     originally validated. -->
+<section id="color-section">
+  <h2>Select Colour</h2>
+  <div class="color-swatch" data-color="Red" style="background:#c0392b"></div>
+  <div class="color-swatch" data-color="Blue" style="background:#2980b9"></div>
+  <div class="color-swatch" data-color="White" style="background:#ecf0f1"></div>
+</section>
+
+<!-- Decoy cluster: structurally identical to the trim picker (repeated
+     clickable cards with a heading) but semantically unrelated and using a
+     distinct class name. Exists to test whether generic clustering
+     over-eagerly treats every repeated-card pattern on the page as a
+     variant/trim picker rather than scoping to the correct one. No engine
+     wiring — clicks are intentionally inert. -->
+<section id="related-models-section">
+  <h2>Related Models</h2>
+  <div class="related-card" data-model="Compact SUV">Compact SUV</div>
+  <div class="related-card" data-model="Sedan">Sedan</div>
+  <div class="related-card" data-model="Hatchback">Hatchback</div>
+</section>
+
+<!-- MSIL-pattern colour selector: exact structural selectors from
+     discovery/pattern_library.py COLOR_PATTERN (expand_arrow, collapse_btn,
+     color_radio, selected_name), used ONLY because ColorsPlugin's dedicated
+     "colors" kind has no generic classification path — component_classifier
+     .py's _classify_colors() checks exclusively for
+     ".color__selector .arrow-icon". pattern_library.py's own docstring
+     documents these as candidates already verified against the live DOM
+     before being trusted, not a new manufacturer-specific assumption.
+     Deliberately NOT using input[name='carColor']: that literal string is
+     individually named in tests/regression/test_manufacturer_ratchet.py's
+     denylist as a brand-identifying artifact (distinct from the generic
+     verb-noun CSS class conventions used elsewhere here), so this section
+     relies on color_radio's own data-color attribute — one of
+     COLOR_PATTERN's documented name_attrs fallbacks — instead, exercising
+     ColorPage's graceful-degradation path honestly. -->
+<section id="msil-color-section">
+  <h2>Exterior Colour</h2>
+  <div class="color__selector">
+    <span class="arrow-icon" id="msil-color-expand">Select Colour ▾</span>
+  </div>
+  <div id="msil-color-options" style="display:none;">
+    <label class="color-radio" data-color="Graphite Grey">Graphite Grey</label>
+    <label class="color-radio" data-color="Pearl Arctic White">Pearl Arctic White</label>
+    <label class="color-radio" data-color="Midnight Black">Midnight Black</label>
+    <!-- Canary: visually present and clickable, but its handler is
+         deliberately never wired below — verifies FOVE/verification catch
+         a "control exists, does nothing" defect on the colors kind. -->
+    <label class="color-radio" data-color="Canary Copper" id="msil-color-canary">Canary Copper</label>
+    <button class="down-arrow-btn" id="msil-color-collapse">Done</button>
+  </div>
+  <p class="selected-color-name" id="msil-selected-color-name">Graphite Grey</p>
+</section>
+
+<!-- MSIL-pattern environment selector: exact structural selectors from
+     ENVIRONMENT_PATTERN (panel_btn, card_css, active_class). Same rationale
+     as the colour section above — _classify_environment() has no generic
+     fallback. -->
+<section id="msil-environment-section">
+  <h2>Environment</h2>
+  <button class="interaction__picture-btn" id="msil-env-panel-btn">Change Environment</button>
+  <div id="msil-env-cards" style="display:none;">
+    <div class="card active" data-card="day">Day</div>
+    <div class="card" data-card="night">Night</div>
+    <!-- Canary: present and clickable, but never toggles the active class —
+         verifies FOVE catches an environment switch that reports success
+         but leaves scene state unchanged. -->
+    <div class="card" data-card="studio" id="msil-env-canary">Studio</div>
+  </div>
+</section>
+
+<!-- MSIL-pattern interior selector: exact structural selectors from
+     INTERIOR_PATTERN (tab, seat_switch), plus the paired exterior-tab class
+     used by the corresponding page object to close the interior view. Same
+     rationale as above — _classify_interior() has no generic fallback. -->
+<section id="msil-interior-section">
+  <h2>Interior</h2>
+  <button class="interaction__int-btn" id="msil-int-tab">Interior View</button>
+  <button class="interaction__ext-btn" id="msil-ext-tab" style="display:none;">Exterior View</button>
+  <div id="msil-interior-panel" style="display:none;">
+    <!-- Canary: the FIRST click genuinely changes label + view state; every
+         click after that is a deliberate no-op, reproducing a
+         stuck-seat-view class of defect (the same shape previously
+         identified and deferred as an existing _click_seat_switch() gap). -->
+    <button class="switch-btn" id="msil-seat-switch">Front Seat</button>
+    <div id="msil-seat-view" data-seat-view="front"></div>
+  </div>
+</section>
+
+<!-- Doors: existing generic toggle_generic control, upgraded with the
+     ".door-toggle" class — one of TOGGLE_PATTERNS["doors"].selectors'
+     generic-sounding fallback candidates (not the MSIL-exact
+     "interaction__doors-btn" class) — so it now also classifies into
+     TogglePlugin's dedicated "doors" kind and exercises its FOVE hook,
+     which no component in this fixture had reached before. Canary
+     behaviour (see script below) is unchanged from the original,
+     already-validated defect. -->
+<section id="doors-section">
+  <h2>Doors</h2>
+  <!-- tooltip-target carries the ON/OFF signal pages/_toggle_mixin.py's
+       ToggleMixin actually reads (el.get_attribute("tooltip-target")) —
+       confirmed by direct inspection, not the HTML title attribute. -->
+  <button id="door-toggle" class="door-toggle" tooltip-target="Open Door">Open Doors</button>
+</section>
+
+<!-- Windows / Mirrors / Lights: fully generic DOM controls. Their value is
+     purely in the runtime-API layer (discovery/runtime_api/test_generator.py
+     matches verb+noun toggle/getter method name pairs regardless of how the
+     DOM control classifies), so no MSIL-pattern markup is needed here.
+     Windows and Mirrors are genuinely, correctly wired (a second "positive
+     control" pair, independent of trim/colour). Lights repeats the doors
+     canary shape — a second, independent instance of the same "DOM flips,
+     engine state never moves" defect class — to test whether reconciliation
+     catches it consistently across more than one capability. -->
+<section id="windows-section">
+  <h2>Windows</h2>
+  <button id="window-toggle">Open Windows</button>
+</section>
+<section id="mirrors-section">
+  <h2>Mirrors (ORVM)</h2>
+  <button id="mirror-toggle">Fold Mirrors</button>
+</section>
+<section id="lights-section">
+  <h2>Lights</h2>
+  <button id="light-toggle">Turn On Lights</button>
+</section>
+
+<!-- Hotspots: generic tooltip-based control (title flips between two
+     recognizable on/off phrases), reachable via toggle_generic's tooltip
+     heuristic rather than TOGGLE_PATTERNS["hotspots"], which has no generic
+     fallback selector at all. A second element deliberately carries no
+     tooltip, aria-label, or recognizable naming convention at all — bait
+     for the Unknown Interactive Component reporting path (CLAUDE.md
+     "Unknown components" section) rather than any known classifier. -->
+<section id="hotspot-section">
+  <h2>Vehicle Hotspots</h2>
+  <button id="hotspot-engine" title="Show Hotspot Info">&#9679;</button>
+  <div id="hotspot-mystery"></div>
+</section>
+
+<section id="spec-panel">
+  <h2>Current Configuration</h2>
+  <p>Trim: <span id="current-trim">Base</span></p>
+  <p>Colour: <span id="current-color">Red</span></p>
+</section>
+
+<script>
+(function () {
+  "use strict";
+
+  // Real, correctly-wired state (trim/colour) — the "genuine positive"
+  // control for this fixture: DOM and engine state move together.
+  var state = { trim: "Base", color: "Red" };
+
+  // Deliberately blind state (doors, lights) — "genuine negative"/canary
+  // controls: the DOM-visible button flips, engine state never does.
+  var doorEngineState = false;
+  var lightEngineState = false;
+
+  // Genuinely, correctly wired state (windows, mirrors) — second positive
+  // control pair, independent of trim/colour.
+  var windowEngineState = false;
+  var mirrorEngineState = false;
+
+  // MSIL-pattern colour selector state.
+  var msilColorState = "Graphite Grey";
+
+  // Mixed interaction: switching trim resets the MSIL-pattern colour
+  // selection to a trim-specific default, so a capability's observable
+  // state can depend on an action taken in a completely different section
+  // of the page rather than being independently self-contained.
+  var TRIM_DEFAULT_COLOR = {
+    "Base": "Graphite Grey",
+    "Sport": "Midnight Black",
+    "Premium": "Pearl Arctic White"
+  };
+
+  // window.MockConfigEngine — a vendor-agnostic runtime API surface.
+  // Named deliberately unlike "ONE3D" to exercise discovery/runtime_api/
+  // detector.py's generic verb+noun heuristic scan rather than any
+  // hardcoded alias. Method names below intentionally cross the MIN_SCORE
+  // threshold (changeVariant, toggleDoor, getColorList, setColor, etc. are
+  // all verb+noun pairs) so this global is genuinely DISCOVERED, not just
+  // present.
+  window.MockConfigEngine = {
+    getVariantList: function () { return ["Base", "Sport", "Premium"]; },
+    getSelectedVariant: function () { return state.trim; },
+    changeVariant: function (name) {
+      state.trim = name;
+      document.getElementById("current-trim").textContent = name;
+      Array.prototype.forEach.call(document.querySelectorAll(".trim-card"), function (el) {
+        el.classList.toggle("selected", el.getAttribute("data-trim") === name);
+      });
+
+      // Mixed interaction: reset the MSIL-pattern colour selection to this
+      // trim's default.
+      var defaultColor = TRIM_DEFAULT_COLOR[name] || "Graphite Grey";
+      msilColorState = defaultColor;
+      var nameEl = document.getElementById("msil-selected-color-name");
+      if (nameEl) { nameEl.textContent = defaultColor; }
+      Array.prototype.forEach.call(document.querySelectorAll("#msil-color-options .color-radio"), function (l) {
+        l.classList.toggle("selected", l.getAttribute("data-color") === defaultColor);
+      });
+
+      return true;
+    },
+    getColorList: function () { return ["Red", "Blue", "White"]; },
+    getColorData: function () { return state.color; },
+    setColor: function (name) {
+      state.color = name;
+      document.getElementById("current-color").textContent = name;
+      Array.prototype.forEach.call(document.querySelectorAll(".color-swatch"), function (el) {
+        el.classList.toggle("selected", el.getAttribute("data-color") === name);
+      });
+      return true;
+    },
+    getMsilColor: function () { return msilColorState; },
+    // Deliberately stale — see doors-section comment above.
+    isDoorOpen: function () { return doorEngineState; },
+    toggleDoor: function () {
+      // Intentionally does NOT update doorEngineState. The DOM click
+      // handler below flips its own visible state independently.
+      return doorEngineState;
+    },
+    getWindowState: function () { return windowEngineState; },
+    toggleWindows: function () { windowEngineState = !windowEngineState; return windowEngineState; },
+    isMirrorFolded: function () { return mirrorEngineState; },
+    toggleMirrors: function () { mirrorEngineState = !mirrorEngineState; return mirrorEngineState; },
+    // Deliberately stale — second canary of the same defect class as doors.
+    isLightsOn: function () { return lightEngineState; },
+    toggleLights: function () { return lightEngineState; }
+  };
+
+  Array.prototype.forEach.call(document.querySelectorAll(".trim-card"), function (el) {
+    el.addEventListener("click", function () {
+      window.MockConfigEngine.changeVariant(el.getAttribute("data-trim"));
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".color-swatch"), function (el) {
+    el.addEventListener("click", function () {
+      window.MockConfigEngine.setColor(el.getAttribute("data-color"));
+    });
+  });
+
+  var domDoorOpen = false;
+  document.getElementById("door-toggle").addEventListener("click", function () {
+    domDoorOpen = !domDoorOpen;
+    window.MockConfigEngine.toggleDoor();   // called, but never changes engine state
+    var btn = document.getElementById("door-toggle");
+    btn.textContent = domDoorOpen ? "Close Doors" : "Open Doors";
+    btn.classList.toggle("active", domDoorOpen);
+    btn.setAttribute("tooltip-target", domDoorOpen ? "Close Door" : "Open Door");
+  });
+
+  var domWindowOpen = false;
+  document.getElementById("window-toggle").addEventListener("click", function () {
+    domWindowOpen = !domWindowOpen;
+    window.MockConfigEngine.toggleWindows();   // correctly wired
+    var btn = document.getElementById("window-toggle");
+    btn.textContent = domWindowOpen ? "Close Windows" : "Open Windows";
+    btn.classList.toggle("active", domWindowOpen);
+  });
+
+  var domMirrorFolded = false;
+  document.getElementById("mirror-toggle").addEventListener("click", function () {
+    domMirrorFolded = !domMirrorFolded;
+    window.MockConfigEngine.toggleMirrors();   // correctly wired
+    var btn = document.getElementById("mirror-toggle");
+    btn.textContent = domMirrorFolded ? "Unfold Mirrors" : "Fold Mirrors";
+    btn.classList.toggle("active", domMirrorFolded);
+  });
+
+  var domLightOn = false;
+  document.getElementById("light-toggle").addEventListener("click", function () {
+    domLightOn = !domLightOn;
+    window.MockConfigEngine.toggleLights();   // called, never updates engine state
+    var btn = document.getElementById("light-toggle");
+    btn.textContent = domLightOn ? "Turn Off Lights" : "Turn On Lights";
+    btn.classList.toggle("active", domLightOn);
+  });
+
+  // MSIL-pattern colour selector wiring.
+  document.getElementById("msil-color-expand").addEventListener("click", function () {
+    document.getElementById("msil-color-options").style.display = "block";
+  });
+  document.getElementById("msil-color-collapse").addEventListener("click", function () {
+    document.getElementById("msil-color-options").style.display = "none";
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#msil-color-options .color-radio"), function (el) {
+    if (el.id === "msil-color-canary") { return; } // deliberately unwired
+    el.addEventListener("click", function () {
+      msilColorState = el.getAttribute("data-color");
+      document.getElementById("msil-selected-color-name").textContent = msilColorState;
+      Array.prototype.forEach.call(document.querySelectorAll("#msil-color-options .color-radio"), function (l) {
+        l.classList.toggle("selected", l === el);
+      });
+    });
+  });
+
+  // MSIL-pattern environment selector wiring.
+  document.getElementById("msil-env-panel-btn").addEventListener("click", function () {
+    var el = document.getElementById("msil-env-cards");
+    el.style.display = (el.style.display === "none" || !el.style.display) ? "block" : "none";
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#msil-env-cards .card"), function (el) {
+    el.addEventListener("click", function () {
+      // The panel auto-closes after every selection — confirmed against
+      // pages/environment_page.py's own contract ("the panel auto-closes
+      // after a selection, so we reopen it before every environment
+      // click"); _close_panel() is defined there but never called, so
+      // auto-close-on-select is the only real closing mechanism. Applied
+      // unconditionally, including for the canary below, so the canary
+      // isolates its ONE intended signal (active class never applied)
+      // rather than also leaking a stuck-open panel as an unintended
+      // second failure mode.
+      document.getElementById("msil-env-cards").style.display = "none";
+      if (el.getAttribute("data-card") === "studio") { return; } // deliberately inert canary
+      Array.prototype.forEach.call(document.querySelectorAll("#msil-env-cards .card"), function (c) {
+        c.classList.toggle("active", c === el);
+      });
+    });
+  });
+
+  // MSIL-pattern interior selector wiring.
+  document.getElementById("msil-int-tab").addEventListener("click", function () {
+    document.getElementById("msil-interior-panel").style.display = "block";
+    document.getElementById("msil-int-tab").style.display = "none";
+    document.getElementById("msil-ext-tab").style.display = "inline-block";
+  });
+  document.getElementById("msil-ext-tab").addEventListener("click", function () {
+    document.getElementById("msil-interior-panel").style.display = "none";
+    document.getElementById("msil-ext-tab").style.display = "none";
+    document.getElementById("msil-int-tab").style.display = "inline-block";
+  });
+  var seatClickCount = 0;
+  document.getElementById("msil-seat-switch").addEventListener("click", function () {
+    seatClickCount++;
+    if (seatClickCount === 1) {
+      document.getElementById("msil-seat-switch").textContent = "Rear Seat";
+      document.getElementById("msil-seat-view").setAttribute("data-seat-view", "rear");
+    }
+    // Every subsequent click is a deliberate no-op — see canary comment above.
+  });
+
+  // Hotspot wiring.
+  var hotspotOpen = false;
+  document.getElementById("hotspot-engine").addEventListener("click", function () {
+    hotspotOpen = !hotspotOpen;
+    var btn = document.getElementById("hotspot-engine");
+    btn.title = hotspotOpen ? "Hide Hotspot Info" : "Show Hotspot Info";
+  });
+  document.getElementById("hotspot-mystery").addEventListener("click", function () {
+    // Deliberately no observable effect and no classifiable attributes.
+  });
+
+  // Initial selected-state paint, matching the "Base"/"Red" defaults above.
+  document.querySelector('.trim-card[data-trim="Base"]').classList.add("selected");
+  document.querySelector('.color-swatch[data-color="Red"]').classList.add("selected");
+  document.querySelector('#msil-color-options .color-radio[data-color="Graphite Grey"]').classList.add("selected");
+})();
+</script>
+</body>
+</html>

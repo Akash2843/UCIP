@@ -1,0 +1,606 @@
+{
+  "url": "https://threejs.org/examples/webgl_geometry_cube.html",
+  "headless": true,
+  "repeats": 5,
+  "detection": {
+    "canvas_count": 1,
+    "has_three": false
+  },
+  "runs": [
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 20.02,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 21.07,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "8192"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 25.73,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 25.81,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1902"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 22.31,
+        "ctx_err": null,
+        "elapsed_ms": 0.20000004768371582,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 28.58,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 44.63,
+        "ctx_err": null,
+        "elapsed_ms": 23.19999998807907,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (Google)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 40.71,
+        "ctx_err": null,
+        "elapsed_ms": 26.100000023841858,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 41.55,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 27.01,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 39.76,
+        "ctx_err": null,
+        "elapsed_ms": 17.299999952316284,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 18.55,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 27.0,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 29.41,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 40.64,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "8192"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 27.39,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 45.11,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1902"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 27.97,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 20.64,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 76.61,
+        "ctx_err": null,
+        "elapsed_ms": 45.19999998807907,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (Google)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 58.91,
+        "ctx_err": null,
+        "elapsed_ms": 28,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 13.66,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 21.02,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 50.02,
+        "ctx_err": null,
+        "elapsed_ms": 23.700000047683716,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 25.68,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 24.08,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 35.11,
+        "ctx_err": null,
+        "elapsed_ms": 0.699999988079071,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 25.76,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "8192"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 22.85,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 22.61,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1902"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 14.9,
+        "ctx_err": null,
+        "elapsed_ms": 0.09999996423721313,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 26.74,
+        "ctx_err": null,
+        "elapsed_ms": 0.09999996423721313,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 35.1,
+        "ctx_err": null,
+        "elapsed_ms": 17.099999964237213,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (Google)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 34.89,
+        "ctx_err": null,
+        "elapsed_ms": 24.399999976158142,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 27.11,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 18.94,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 62.11,
+        "ctx_err": null,
+        "elapsed_ms": 27,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 13.06,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 16.68,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 21.01,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 22.87,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "8192"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 24.46,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 27.24,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1902"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 25.95,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 15.29,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 35.98,
+        "ctx_err": null,
+        "elapsed_ms": 23.5,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (Google)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 42.46,
+        "ctx_err": null,
+        "elapsed_ms": 25.100000023841858,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 30.32,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 27.95,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 27.0,
+        "ctx_err": null,
+        "elapsed_ms": 11,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 14.69,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 12.1,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 16.77,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 27.92,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "8192"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 13.8,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 16.39,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1902"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 23.59,
+        "ctx_err": null,
+        "elapsed_ms": 0.09999996423721313,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 26.76,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 46.45,
+        "ctx_err": null,
+        "elapsed_ms": 22.299999952316284,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (Google)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 45.76,
+        "ctx_err": null,
+        "elapsed_ms": 19.80000001192093,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 21.4,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 28.56,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 45.56,
+        "ctx_err": null,
+        "elapsed_ms": 21.30000001192093,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 21.41,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 26.62,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "url": "https://www.nexaexperience.com/configurator/e-vitara",
+  "component_kinds_discovered": [
+    "accessories",
+    "colors",
+    "dom_baseline",
+    "doors",
+    "environment",
+    "hotspots",
+    "interior",
+    "lights",
+    "orvm",
+    "tabs",
+    "variants",
+    "videos",
+    "webgl_runtime",
+    "wheels",
+    "windows"
+  ],
+  "webgl_runtime_components": [
+    {
+      "kind": "webgl_runtime",
+      "source": "runtime",
+      "confidence": 0.9,
+      "count": 1,
+      "selectors": {},
+      "sample_attrs": {},
+      "label": "WEBGL_RUNTIME",
+      "region": "configurator",
+      "evidence": [
+        "engine:threejs",
+        "context:webgl2"
+      ],
+      "semantic_kind": "",
+      "verification_method": "webgl_context_probe"
+    }
+  ],
+  "precheck": {
+    "ok": true,
+    "reason": ""
+  },
+  "checks": [
+    {
+      "name": "webgl_context",
+      "status": "PASS",
+      "actual": "1 canvas(es), engine=threejs"
+    },
+    {
+      "name": "context_not_lost",
+      "status": "PASS"
+    },
+    {
+      "name": "renderer_reachable",
+      "status": "PASS",
+      "actual": "context_type=webgl2"
+    },
+    {
+      "name": "scene_graph_reachable",
+      "status": "PASS",
+      "actual": "14 node(s), engine=threejs"
+    },
+    {
+      "name": "meshes_present",
+      "status": "PASS",
+      "actual": "12 mesh(es)"
+    },
+    {
+      "name": "draw_calls_observed",
+      "status": "PASS",
+      "actual": "567"
+    }
+  ]
+}

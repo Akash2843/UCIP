@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(\\(Get-Content -Path \"C:\\\\Users\\\\akash.p\\\\Desktop\\\\LEARNING\\\\WORKING DAILY\\\\one3d_funtions.min.js\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(Select-Xml -Path \"$env:TEMP\\\\ucip_regression_result.xml\" -XPath \"/testsuites/testsuite\" | ForEach-Object { $_.Node.Attributes } | Select-Object Name, Value)",
+      "PowerShell(python -m pytest tests/unit/test_device_profile.py tests/unit/test_mobile_profile.py tests/unit/test_device_registry.py -v --tb=short 2>&1)"
+    ]
+  }
+}

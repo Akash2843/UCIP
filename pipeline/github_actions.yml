@@ -1,0 +1,90 @@
+name: UCIP Automation (MCAP engine)
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 22 * * *"        # Nightly at 22:00 UTC
+  workflow_dispatch:
+    inputs:
+      browsers:
+        description: "Number of parallel browsers (1/2/4)"
+        required: false
+        default: "1"
+
+jobs:
+  # Phase 0 regression safety net — runs on every push/PR, no browser needed.
+  regression-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run regression suite
+        run: python -m pytest tests --cov=discovery --cov=runner --cov=plugins --cov=adapters --cov=reports --cov-report=term
+
+  # Live automation — nightly / manual only (needs a browser + the target site).
+  automation:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: regression-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Setup Chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      # NOTE: the old --variants flag no longer exists (discovery finds the
+      # variant list itself); passing it made launcher.py exit 2 on every run.
+      - name: Run automation
+        run: |
+          python launcher.py \
+            --headless \
+            --browsers ${{ github.event.inputs.browsers || '1' }}
+
+      - name: Upload HTML Report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: automation-html-report-${{ github.run_number }}
+          path: reports/*.html
+          retention-days: 30
+
+      - name: Upload JSON Report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: automation-json-report-${{ github.run_number }}
+          path: reports/*.json
+          retention-days: 30
+
+      - name: Upload Logs
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: automation-logs-${{ github.run_number }}
+          path: logs/
+          retention-days: 14

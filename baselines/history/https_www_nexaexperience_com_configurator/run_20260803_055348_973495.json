@@ -1,0 +1,164 @@
+{
+  "identity_url": "https://www.nexaexperience.com/configurator",
+  "source_url": "https://www.nexaexperience.com/configurator/",
+  "saved_at": "2026-08-03T05:53:48.973544",
+  "blueprint": {
+    "url": "https://www.nexaexperience.com/configurator",
+    "title": "Configurator",
+    "timestamp": "2026-08-03T05:53:48.647212",
+    "variants": [],
+    "variant_count": 0,
+    "one3d": {
+      "present": false,
+      "alias": "",
+      "global_name": "",
+      "detection": "",
+      "score": 0,
+      "variant_list": [],
+      "color_count": 0,
+      "camera_count": 0,
+      "api_inventory": null
+    },
+    "runtime_api": {
+      "present": false,
+      "alias": "",
+      "global_name": "",
+      "detection": "",
+      "score": 0,
+      "variant_list": [],
+      "color_count": 0,
+      "camera_count": 0,
+      "api_inventory": null
+    },
+    "framework": {
+      "frameworks": [
+        "unknown"
+      ],
+      "shadow_dom_hosts": 0,
+      "lazy_loaded_images": 25,
+      "canvases": 0,
+      "webgl_canvases": 0,
+      "iframes": 1
+    },
+    "region": {
+      "landmark_count": 2,
+      "structural_chrome_count": 0,
+      "total_chrome_elements": 2,
+      "configurator_region": "body"
+    },
+    "variant_map": {},
+    "phases": [
+      {
+        "name": "stabilize",
+        "status": "ok",
+        "duration_s": 1.725,
+        "summary": "page reached stable state",
+        "error": ""
+      },
+      {
+        "name": "website_fingerprinting",
+        "status": "ok",
+        "duration_s": 0.006,
+        "summary": "frameworks=['unknown'] shadow_dom_hosts=0 canvases=0 (webgl=0)",
+        "error": ""
+      },
+      {
+        "name": "region_segmentation",
+        "status": "ok",
+        "duration_s": 0.007,
+        "summary": "2 landmark + 0 structural chrome; configurator region: body",
+        "error": ""
+      },
+      {
+        "name": "runtime_api_detection",
+        "status": "ok",
+        "duration_s": 0.033,
+        "summary": "no runtime API",
+        "error": ""
+      },
+      {
+        "name": "semantic_discovery",
+        "status": "ok",
+        "duration_s": 0.03,
+        "summary": "3 component(s) discovered",
+        "error": ""
+      },
+      {
+        "name": "variant_discovery",
+        "status": "ok",
+        "duration_s": 0.049,
+        "summary": "0 variant(s)",
+        "error": ""
+      },
+      {
+        "name": "component_enrichment",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "nothing to enrich",
+        "error": ""
+      },
+      {
+        "name": "learning_persistence",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "learning mode disabled",
+        "error": ""
+      }
+    ],
+    "components": [
+      {
+        "kind": "dom_baseline",
+        "source": "pattern",
+        "confidence": 1.0,
+        "count": 1,
+        "selectors": {},
+        "sample_attrs": {},
+        "label": "DOM_BASELINE",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "always_on"
+      },
+      {
+        "kind": "interactive_cluster",
+        "source": "heuristic",
+        "confidence": 0.4,
+        "count": 1,
+        "selectors": {
+          "css": "a[class=\"disclaimer termsCondition\"]"
+        },
+        "sample_attrs": {},
+        "label": "controls:*Terms and Conditions Applied",
+        "region": "configurator",
+        "evidence": [
+          "*Terms and Conditions Applied"
+        ],
+        "semantic_kind": "",
+        "verification_method": "structural_heuristic"
+      },
+      {
+        "kind": "feature_cluster",
+        "source": "heuristic",
+        "confidence": 0.7,
+        "count": 7,
+        "selectors": {
+          "css": "[data-mcap-feature-videos]",
+          "recipe": {
+            "attr": "data-mcap-feature-videos",
+            "tag": "LI",
+            "class": "clip g-lg-4 g-md-4 g-sm-4 configurator-card-item"
+          }
+        },
+        "sample_attrs": {},
+        "label": "feature:videos",
+        "region": "configurator",
+        "evidence": [
+          "keyword-cluster score=7"
+        ],
+        "semantic_kind": "videos",
+        "verification_method": "keyword_heuristic"
+      }
+    ],
+    "component_count": 3
+  }
+}

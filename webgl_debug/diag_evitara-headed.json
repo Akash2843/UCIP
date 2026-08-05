@@ -1,0 +1,606 @@
+{
+  "url": "https://www.nexaexperience.com/configurator/e-vitara",
+  "headless": false,
+  "repeats": 5,
+  "detection": {
+    "canvas_count": 1,
+    "has_three": true
+  },
+  "runs": [
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 7.66,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 8.69,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16384"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 7.62,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 8.02,
+        "ctx_err": null,
+        "elapsed_ms": 0.09999996423721313,
+        "err": null,
+        "ok": true,
+        "result_preview": "3072"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 8.07,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 6.87,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 6.73,
+        "ctx_err": null,
+        "elapsed_ms": 0.30000001192092896,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (NVIDIA)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 6.26,
+        "ctx_err": null,
+        "elapsed_ms": 0.20000004768371582,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 6.07,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 6.83,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 6.65,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "1282"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 7.1,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 6.88,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 5.69,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 5.81,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16384"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 5.15,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 5.49,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "3072"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 6.19,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 5.83,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 6.17,
+        "ctx_err": null,
+        "elapsed_ms": 0.19999998807907104,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (NVIDIA)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 7.42,
+        "ctx_err": null,
+        "elapsed_ms": 0.30000001192092896,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 6.67,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 6.92,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 8.47,
+        "ctx_err": null,
+        "elapsed_ms": 0.19999998807907104,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 5.55,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 5.42,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 5.72,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 5.99,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16384"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 6.79,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 6.15,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "3072"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 6.22,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 5.68,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 5.8,
+        "ctx_err": null,
+        "elapsed_ms": 0.30000001192092896,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (NVIDIA)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 6.83,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 5.92,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 5.73,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 6.09,
+        "ctx_err": null,
+        "elapsed_ms": 0.30000001192092896,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 6.41,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 5.38,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 5.75,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 5.89,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16384"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 6.02,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 6.12,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "3072"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 6.16,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 5.18,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 5.63,
+        "ctx_err": null,
+        "elapsed_ms": 0.19999998807907104,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (NVIDIA)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 6.11,
+        "ctx_err": null,
+        "elapsed_ms": 0.19999998807907104,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 6.37,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 6.23,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 6.22,
+        "ctx_err": null,
+        "elapsed_ms": 0.20000004768371582,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 5.57,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 5.74,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    },
+    {
+      "getContextAttributes": {
+        "python_timeout": false,
+        "python_wall_ms": 5.38,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{\"alpha\":true,\"antialias\":true,\"depth\":true,\"desynchronized\":false,\"failIfMajorPerformanceCaveat\":false,\"powerPreference\":\"default\",\"premultipliedAlpha\":true,\"preserveDrawingBuffer\":false,\"stencil\":fa"
+      },
+      "getParameter_MAX_TEXTURE_SIZE": {
+        "python_timeout": false,
+        "python_wall_ms": 6.14,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16384"
+      },
+      "getParameter_MAX_VERTEX_ATTRIBS": {
+        "python_timeout": false,
+        "python_wall_ms": 6.17,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "16"
+      },
+      "drawingBufferWidth_property": {
+        "python_timeout": false,
+        "python_wall_ms": 6.17,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "3072"
+      },
+      "getSupportedExtensions": {
+        "python_timeout": false,
+        "python_wall_ms": 5.6,
+        "ctx_err": null,
+        "elapsed_ms": 0.10000002384185791,
+        "err": null,
+        "ok": true,
+        "result_preview": "[\"EXT_clip_control\",\"EXT_color_buffer_float\",\"EXT_color_buffer_half_float\",\"EXT_conservative_depth\",\"EXT_depth_clamp\",\"EXT_disjoint_timer_query_webgl2\",\"EXT_float_blend\",\"EXT_polygon_offset_clamp\",\"EX"
+      },
+      "getExtension_debug_renderer_info": {
+        "python_timeout": false,
+        "python_wall_ms": 5.8,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "getParameter_UNMASKED_VENDOR": {
+        "python_timeout": false,
+        "python_wall_ms": 6.41,
+        "ctx_err": null,
+        "elapsed_ms": 0.09999996423721313,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"Google Inc. (NVIDIA)\""
+      },
+      "getParameter_UNMASKED_RENDERER": {
+        "python_timeout": false,
+        "python_wall_ms": 6.0,
+        "ctx_err": null,
+        "elapsed_ms": 0.30000001192092896,
+        "err": null,
+        "ok": true,
+        "result_preview": "\"ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\""
+      },
+      "getShaderPrecisionFormat": {
+        "python_timeout": false,
+        "python_wall_ms": 7.35,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "{}"
+      },
+      "isContextLost": {
+        "python_timeout": false,
+        "python_wall_ms": 7.01,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "false"
+      },
+      "getError": {
+        "python_timeout": false,
+        "python_wall_ms": 6.5,
+        "ctx_err": null,
+        "elapsed_ms": 0.20000004768371582,
+        "err": null,
+        "ok": true,
+        "result_preview": "0"
+      },
+      "flush": {
+        "python_timeout": false,
+        "python_wall_ms": 5.9,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      },
+      "finish": {
+        "python_timeout": false,
+        "python_wall_ms": 6.59,
+        "ctx_err": null,
+        "elapsed_ms": 0,
+        "err": null,
+        "ok": true,
+        "result_preview": "true"
+      }
+    }
+  ]
+}

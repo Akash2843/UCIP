@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "engines_active": [
+    "regression_intelligence"
+  ],
+  "generated_at": "2026-08-05T00:26:58.599057",
+  "regression_intelligence": {
+    "engine": "regression_intelligence",
+    "evaluable": true,
+    "run_id": "20260805T002658599066",
+    "capabilities_tracked": 9,
+    "outcomes_recorded": 9,
+    "regressions_found": 0,
+    "regressions": []
+  }
+}

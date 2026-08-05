@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "session_id": "a32574f0-795e-4516-9768-b4483eef06ec",
+  "url": "https://www.nexaexperience.com/configurator/e-vitara",
+  "started_at": 1785746863.1134095,
+  "ended_at": 1785746939.2506888,
+  "records": [
+    {
+      "schema_version": 1,
+      "variant": "Alpha",
+      "module": "VARIANT",
+      "function": "select_and_confirm",
+      "started_at": 1785746863.1134417,
+      "duration_ms": 6152.076900005341,
+      "runtime_state": {
+        "color": {
+          "selected_name": "Celestial Blue",
+          "active_attr": "Celestial Blue"
+        },
+        "environment": "studio",
+        "doors": false,
+        "windows": false,
+        "orvm": false,
+        "lights": false,
+        "wheels": false,
+        "hotspots": false,
+        "interior_active": false,
+        "accessories": [],
+        "variant": "Alpha"
+      },
+      "fps": {
+        "fps": 0,
+        "frames_total": 0,
+        "elapsed_ms": 0.2999999523162842
+      },
+      "memory": {
+        "used_js_heap_size": 156633231,
+        "total_js_heap_size": 165816955,
+        "js_heap_size_limit": 4395630592
+      },
+      "dom": {
+        "node_count": 1691
+      },
+      "runtime": {
+        "url": "https://www.nexaexperience.com/configurator/e-vitara",
+        "ready_state": "complete",
+        "visibility_state": "visible"
+      },
+      "renderer": null,
+      "network": {
+        "request_count": 0,
+        "failed_count": 0,
+        "by_resource_type": {}
+      },
+      "device": {
+        "hardware_concurrency": 8,
+        "device_memory": 16,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "device_pixel_ratio": 1.25,
+        "max_touch_points": null,
+        "connection_type": "4g",
+        "connection_downlink": 1.75,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      },
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "variant": "Alpha",
+      "module": "COLOR",
+      "function": "validate_all_colors",
+      "started_at": 1785746869.5396674,
+      "duration_ms": 32354.365500155836,
+      "runtime_state": {
+        "color": {
+          "selected_name": "Bluish Black",
+          "active_attr": "Bluish Black"
+        },
+        "environment": "studio",
+        "doors": false,
+        "windows": false,
+        "orvm": false,
+        "lights": false,
+        "wheels": false,
+        "hotspots": false,
+        "interior_active": false,
+        "accessories": [],
+        "variant": "Alpha"
+      },
+      "fps": {
+        "fps": 15.607799606960425,
+        "frames_total": 509,
+        "elapsed_ms": 32612.199999809265
+      },
+      "memory": {
+        "used_js_heap_size": 158656054,
+        "total_js_heap_size": 168441278,
+        "js_heap_size_limit": 4395630592
+      },
+      "dom": {
+        "node_count": 1691
+      },
+      "runtime": {
+        "url": "https://www.nexaexperience.com/configurator/e-vitara",
+        "ready_state": "complete",
+        "visibility_state": "visible"
+      },
+      "renderer": null,
+      "network": {
+        "request_count": 0,
+        "failed_count": 0,
+        "by_resource_type": {}
+      },
+      "device": {
+        "hardware_concurrency": 8,
+        "device_memory": 16,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "device_pixel_ratio": 1.25,
+        "max_touch_points": null,
+        "connection_type": "4g",
+        "connection_downlink": 1.75,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      },
+      "error": null
+    },
+    {
+      "schema_version": 1,
+      "variant": "Alpha",
+      "module": "ENVIRONMENT",
+      "function": "validate_all_environments",
+      "started_at": 1785746902.1296794,
+      "duration_ms": 36714.6624000743,
+      "runtime_state": {
+        "color": {
+          "selected_name": "Bluish Black",
+          "active_attr": "Bluish Black"
+        },
+        "environment": "studio",
+        "doors": false,
+        "windows": false,
+        "orvm": false,
+        "lights": false,
+        "wheels": false,
+        "hotspots": false,
+        "interior_active": false,
+        "accessories": [],
+        "variant": "Alpha"
+      },
+      "fps": {
+        "fps": 83.85914478809195,
+        "frames_total": 3607,
+        "elapsed_ms": 69555.09999990463
+      },
+      "memory": {
+        "used_js_heap_size": 159784001,
+        "total_js_heap_size": 165770221,
+        "js_heap_size_limit": 4395630592
+      },
+      "dom": {
+        "node_count": 1695
+      },
+      "runtime": {
+        "url": "https://www.nexaexperience.com/configurator/e-vitara",
+        "ready_state": "complete",
+        "visibility_state": "visible"
+      },
+      "renderer": null,
+      "network": {
+        "request_count": 6,
+        "failed_count": 0,
+        "by_resource_type": {
+          "xhr": 2,
+          "fetch": 3,
+          "image": 1
+        }
+      },
+      "device": {
+        "hardware_concurrency": 8,
+        "device_memory": 16,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "device_pixel_ratio": 1.25,
+        "max_touch_points": null,
+        "connection_type": "4g",
+        "connection_downlink": 1.75,
+        "gpu": {
+          "vendor": "Google Inc. (Intel)",
+          "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        }
+      },
+      "error": null
+    }
+  ],
+  "device": {
+    "hardware_concurrency": 8,
+    "device_memory": 16,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+    "device_pixel_ratio": 1.25,
+    "max_touch_points": null,
+    "connection_type": "4g",
+    "connection_downlink": 1.75,
+    "gpu": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x00009A49) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    }
+  }
+}

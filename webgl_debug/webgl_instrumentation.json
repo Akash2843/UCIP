@@ -1,0 +1,67 @@
+{
+  "fps_before": null,
+  "fps_after": null,
+  "install_result": true,
+  "snapshot_after_install": {
+    "installed": true,
+    "installed_at_ms": 1784598738911,
+    "uptime_ms": 1624.0,
+    "counters": {
+      "draw_calls": 0,
+      "texture_uploads": 0,
+      "program_links": 0,
+      "buffer_writes": 0,
+      "uniform_updates": 0
+    },
+    "frame_count": 1,
+    "context_lost_count": 0,
+    "context_restored_count": 0,
+    "last_context_lost_at_ms": null,
+    "last_context_restored_at_ms": null
+  },
+  "idle_baseline": {
+    "calibrated": true,
+    "sample_window_ms": 15067.0,
+    "draw_calls_per_sec": 2.853919161080507,
+    "texture_uploads_per_sec": 0.0,
+    "program_links_per_sec": 0.0,
+    "buffer_writes_per_sec": 0.0,
+    "uniform_updates_per_sec": 3.25214043937081,
+    "frames_per_sec": 0.06637021304838389
+  },
+  "snapshot_after_idle_window": {
+    "installed": true,
+    "installed_at_ms": 1784598738911,
+    "uptime_ms": 16782.0,
+    "counters": {
+      "draw_calls": 43,
+      "texture_uploads": 0,
+      "program_links": 0,
+      "buffer_writes": 0,
+      "uniform_updates": 49
+    },
+    "frame_count": 2,
+    "context_lost_count": 0,
+    "context_restored_count": 0,
+    "last_context_lost_at_ms": null,
+    "last_context_restored_at_ms": null
+  },
+  "idle_window_delta": {
+    "elapsed_ms": 15158.0,
+    "frames_elapsed": 1,
+    "raw": {
+      "draw_calls": 43,
+      "texture_uploads": 0,
+      "program_links": 0,
+      "buffer_writes": 0,
+      "uniform_updates": 49
+    },
+    "baseline_adjusted": {
+      "draw_calls": 0.0,
+      "texture_uploads": 0.0,
+      "program_links": 0.0,
+      "buffer_writes": 0.0,
+      "uniform_updates": 0.0
+    }
+  }
+}

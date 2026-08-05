@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UCIP Automation Report — 2026-08-05 00:25</title>
+<style>
+  :root {
+    --bg: #0f1117; --surface: #1a1d2e; --surface2: #252840;
+    --pass: #22c55e; --fail: #ef4444; --skip: #f59e0b; --warn: #fb923c; --info: #60a5fa;
+    --text: #e2e8f0; --muted: #94a3b8; --border: #2d3149;
+    --font: 'Segoe UI', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 14px; }
+  header { background: linear-gradient(135deg,#1e3a5f,#1a1d2e); padding: 28px 40px; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 22px; font-weight: 700; color: #93c5fd; }
+  header p { color: var(--muted); margin-top: 4px; font-size: 12px; }
+  .container { max-width: 1400px; margin: 0 auto; padding: 32px 40px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); gap: 16px; margin-bottom: 32px; }
+  .card { background: var(--surface); border-radius: 12px; padding: 20px; text-align: center; border: 1px solid var(--border); }
+  .card .val { font-size: 36px; font-weight: 800; }
+  .card .lbl { font-size: 11px; color: var(--muted); margin-top: 4px; letter-spacing: .8px; text-transform: uppercase; }
+  .pass-val { color: var(--pass); } .fail-val { color: var(--fail); } .skip-val { color: var(--skip); }
+  .warn-val { color: var(--warn); } .info-val { color: var(--info); } .rate-val { color: #c084fc; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; margin-bottom: 32px; }
+  th { background: var(--surface2); padding: 12px 16px; text-align: left; font-size: 11px; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
+  td { padding: 12px 16px; border-top: 1px solid var(--border); vertical-align: top; }
+  tr:hover td { background: rgba(255,255,255,.03); }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 700; }
+  .badge-pass { background: rgba(34,197,94,.15); color: var(--pass); }
+  .badge-fail { background: rgba(239,68,68,.15); color: var(--fail); }
+  .badge-skip { background: rgba(245,158,11,.15); color: var(--skip); }
+  .badge-warning { background: rgba(251,146,60,.15); color: var(--warn); }
+  .section-title { font-size: 16px; font-weight: 700; color: #93c5fd; margin: 24px 0 12px; }
+  .mod-block { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+  .mod-block h3 { font-size: 14px; color: #93c5fd; margin-bottom: 12px; }
+  .mod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 8px; }
+  .check { display: flex; justify-content: space-between; align-items: center; padding: 6px 10px; background: var(--surface2); border-radius: 6px; font-size: 12px; }
+  .check .name { color: var(--text); }
+  .env-info { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  footer { text-align: center; padding: 24px; color: var(--muted); font-size: 11px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<header>
+  <h1>UCIP — Universal Configurator Intelligence Platform <span style="font-size:13px;color:#94a3b8;font-weight:400">(MCAP execution engine)</span></h1>
+  <p>URL: https://www.nexaexperience.com/configurator/e-vitara &nbsp;|&nbsp;
+     Run: 2026-08-05 00:25:29 &nbsp;|&nbsp; Duration: 88.14s</p>
+</header>
+<div class="container">
+
+  <div class="cards">
+    <div class="card"><div class="val info-val">1</div><div class="lbl">Total Variants</div></div>
+    <div class="card"><div class="val pass-val">1</div><div class="lbl">Passed</div></div>
+    <div class="card"><div class="val fail-val">0</div><div class="lbl">Failed</div></div>
+    <div class="card"><div class="val skip-val">0</div><div class="lbl">Skipped</div></div>
+    <div class="card"><div class="val warn-val">0</div><div class="lbl">Warned</div></div>
+    <div class="card"><div class="val rate-val">100.0%</div><div class="lbl">Pass Rate</div></div>
+    <div class="card"><div class="val info-val">88.14s</div><div class="lbl">Total Duration</div></div>
+  </div>
+
+  
+  <div class="section-title">Website Blueprint &amp; Capability Discovery</div>
+  <div class="mod-block">
+    <div class="env-info">Title: Configure and Personalize your Maruti Suzuki NEXA E Vitara</div>
+    <div class="env-info">Variants discovered: 3 — Alpha, Zeta, Delta</div>
+    <div class="env-info">Runtime API: detected (window.ONE3D)</div>
+    <div class='env-info'>API Inventory: 224 method(s) — CaptureExtIntShotWithResize, ChangeEnv, __defineGetter__, __defineSetter__, __lookupGetter__, __lookupSetter__, addAccessorie, addAccessory, addAccessoryMesh, addNewAccessory, backseatView, buttonEventListener, buttonHoverEvent, buttonHoverEventListener, buttonHoverOutEventListener, camTweenTo, cameraAllowUserControl, cameraEnableZoom, cameraJson, cameraOffset…</div>
+    <div class='env-info'>Architecture: unknown &nbsp;|&nbsp; canvases: 1 (webgl: 1) &nbsp;|&nbsp; shadow DOM hosts: 0 &nbsp;|&nbsp; lazy images: 31 &nbsp;|&nbsp; iframes: 1</div>
+    <div class='env-info'>Page regions: chrome tagged=2 (2 landmark, 0 structural) &nbsp;|&nbsp; configurator region guess: div#one3d</div>
+    <h3 style="margin-top:12px">Discovered Components (23)</h3>
+    <div class="mod-grid"><div class='check'><span class='name'>dom_baseline <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>colors <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>variants <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>environment <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>interior <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>accessories <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>2</span></div><div class='check'><span class='name'>doors <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>windows <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>orvm <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>lights <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>wheels <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>hotspots <span style='color:#94a3b8'>(pattern)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>runtime_api <span style='color:#94a3b8'>(runtime)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>webgl_runtime <span style='color:#94a3b8'>(runtime)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>toggle_generic <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>toggle_generic <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>toggle_generic <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>toggle_generic <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>interactive_cluster <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>interactive_cluster <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>interactive_cluster <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>interactive_cluster <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>1</span></div><div class='check'><span class='name'>tabs <span style='color:#94a3b8'>(heuristic)</span></span><span style='color:#94a3b8'>6</span></div></div>
+    
+    <h3 style="margin-top:12px">Variant Map (3)</h3>
+    <div class="mod-grid"><div class='check'><span class='name'>Alpha</span><span style='color:#94a3b8'>msil_nexa</span></div><div class='check'><span class='name'>Zeta</span><span style='color:#94a3b8'>msil_nexa</span></div><div class='check'><span class='name'>Delta</span><span style='color:#94a3b8'>msil_nexa</span></div></div>
+  </div>
+  
+  <div class="mod-block">
+    <h3>Execution Plan &nbsp; <span style="color:#94a3b8;font-size:11px">
+      ~67 checks/variant &nbsp;|&nbsp; ~2.8 min/variant</span></h3>
+    <div class="mod-grid"><div class='check'><span class='name'>dom_baseline</span><span style='color:#94a3b8'>dom_baseline</span></div><div class='check'><span class='name'>variants</span><span style='color:#94a3b8'>variants</span></div><div class='check'><span class='name'>colors</span><span style='color:#94a3b8'>colors</span></div><div class='check'><span class='name'>environment</span><span style='color:#94a3b8'>environment</span></div><div class='check'><span class='name'>doors</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>windows</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>orvm</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>lights</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>wheels</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>toggle_generic</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>toggle_generic</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>toggle_generic</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>toggle_generic</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>accessories</span><span style='color:#94a3b8'>accessories</span></div><div class='check'><span class='name'>interior</span><span style='color:#94a3b8'>interior</span></div><div class='check'><span class='name'>interactive_cluster</span><span style='color:#94a3b8'>generic_component</span></div><div class='check'><span class='name'>interactive_cluster</span><span style='color:#94a3b8'>generic_component</span></div><div class='check'><span class='name'>interactive_cluster</span><span style='color:#94a3b8'>generic_component</span></div><div class='check'><span class='name'>interactive_cluster</span><span style='color:#94a3b8'>generic_component</span></div><div class='check'><span class='name'>tabs</span><span style='color:#94a3b8'>generic_component</span></div><div class='check'><span class='name'>hotspots</span><span style='color:#94a3b8'>toggles</span></div><div class='check'><span class='name'>runtime_api</span><span style='color:#94a3b8'>runtime_api</span></div><div class='check'><span class='name'>webgl_runtime</span><span style='color:#94a3b8'>webgl_runtime</span></div></div>
+    
+    
+  </div>
+
+  <div class="section-title">Variant Summary</div>
+  <table>
+    <thead><tr>
+      <th>Variant</th><th>Status</th><th>Duration</th><th>Modules Run</th><th>Error</th>
+    </tr></thead>
+    <tbody><tr><td><b>Alpha</b></td><td><span class="badge badge-pass">PASS</span></td><td>33.3s</td><td style='font-size:11px;color:#94a3b8'>dom_baseline, variants, toggle_generic, accessories, interior, interactive_cluster, tabs, hotspots, webgl_runtime</td><td><span style="color:#ef4444;font-size:11px"></span></td></tr></tbody>
+  </table>
+
+  
+
+  <div class="section-title">Self-Evaluation</div>
+  <div class="mod-block">
+    <div class='env-info'>Modules: 2 passed / 0 failed / 7 skipped &nbsp;|&nbsp; inconclusive checks: 0</div>
+    <div class='env-info'>Discovery: 23 component(s), avg confidence 0.75, 5 low-confidence</div>
+    <div class='env-info'>Capabilities: 23/23 supported (coverage 1.0)</div>
+    <div class='env-info'>Discovery Coverage Analyzer &mdash; Discovery 82% &nbsp;|&nbsp; Verification 59% &nbsp;|&nbsp; Execution 64% &nbsp;|&nbsp; Interaction 5% &nbsp;|&nbsp; Plugin 100% &nbsp;|&nbsp; Confidence Score 0.75</div>
+    <div class='env-info'>Coverage detail: 22 interactive component(s) &nbsp;|&nbsp; 4 unknown &nbsp;|&nbsp; 8 untested &nbsp;|&nbsp; 0 unsupported</div>
+    <div class='env-info'>Phase stabilize: ok (3.846s) page reached stable state</div>
+    <div class='env-info'>Phase website_fingerprinting: ok (0.081s) frameworks=['unknown'] shadow_dom_hosts=0 canvases=1 (webgl=1)</div>
+    <div class='env-info'>Phase region_segmentation: ok (0.113s) 2 landmark + 0 structural chrome; configurator region: div#one3d</div>
+    <div class='env-info'>Phase runtime_api_detection: ok (0.515s) window.ONE3D (vocabulary score=73)</div>
+    <div class='env-info'>Phase semantic_discovery: ok (0.315s) 23 component(s) discovered</div>
+    <div class='env-info'>Phase variant_discovery: ok (3.103s) 3 variant(s)</div>
+    <div class='env-info'>Phase component_enrichment: ok (0.0s) nothing to enrich</div>
+    <div class='env-info'>Phase learning_persistence: ok (0.0s) learning mode disabled</div>
+    <div class='env-info'>Phase capability_planning: ok (0.001s) 23 step(s), 0 unsupported, 0 unmatched</div>
+  </div>
+
+  <div class="section-title">Functional Outcome — Regression Intelligence</div>
+  <div class="mod-block">
+    <div class='env-info'>Capabilities tracked: 9 &nbsp;|&nbsp; outcomes recorded: 9 &nbsp;|&nbsp; regressions found: 0</div>
+  </div>
+
+  <div class="section-title">AI Assisted Findings</div>
+  <div class="mod-block">
+    <div class='env-info'>[NOTICE] webgl_runtime: 'webgl_runtime' evidence was unavailable across all 1 variant(s) it was attempted on</div>
+    <div class='env-info' style='padding-left:16px;color:#64748b'>&#8618; 'webgl_runtime' was discovered/attempted on 1 variant(s) this run, and every one resulted in SKIP. Verification for those variants relied on the remaining evidence sources alone for this capability.</div>
+  </div>
+
+  <div class="section-title">Root Cause Analysis</div>
+  <div class="mod-block">
+    <div class='env-info'>&#9888; ai_assessment.findings[0]: coverage_gap (plausible)</div>
+    <div class='env-info' style='padding-left:16px;color:#64748b'>&#8618; 'webgl_runtime' evidence was unavailable across all 1 variant(s) it was attempted on</div>
+  </div>
+
+  
+
+  <div class="section-title">Unknown Interactive Components</div>
+<div class='mod-block'><h3>controls:Exterior <span style='font-size:11px;color:#94a3b8'>(kind: interactive_cluster, confidence: 0.4)</span></h3><div class='env-info'>DOM location: button[class="interaction__ext-btn active"]</div><div class='env-info'>Screenshot: not captured</div><div class='env-info'>Evidence: Exterior</div><div class='env-info'>Reason unresolved: Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) — no pattern-library selector and no semantic vocabulary term resolved it to a named capability. Best-effort semantic guess: 'exterior'.</div><div class='env-info'>&#9888; Recommendation: If this control repeats across sites/runs, consider adding a dedicated pattern or vocabulary entry for kind 'exterior'. It is still existence-validated in the meantime (no action needed for correctness, only for richer coverage).</div></div>
+<div class='mod-block'><h3>controls:Interior <span style='font-size:11px;color:#94a3b8'>(kind: interactive_cluster, confidence: 0.4)</span></h3><div class='env-info'>DOM location: button[class="interaction__int-btn"]</div><div class='env-info'>Screenshot: not captured</div><div class='env-info'>Evidence: Interior</div><div class='env-info'>Reason unresolved: Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) — no pattern-library selector and no semantic vocabulary term resolved it to a named capability. Best-effort semantic guess: 'interior'.</div><div class='env-info'>&#9888; Recommendation: If this control repeats across sites/runs, consider adding a dedicated pattern or vocabulary entry for kind 'interior'. It is still existence-validated in the meantime (no action needed for correctness, only for richer coverage).</div></div>
+<div class='mod-block'><h3>controls:T&C <span style='font-size:11px;color:#94a3b8'>(kind: interactive_cluster, confidence: 0.4)</span></h3><div class='env-info'>DOM location: span[class="tc-link"]</div><div class='env-info'>Screenshot: not captured</div><div class='env-info'>Evidence: T&C</div><div class='env-info'>Reason unresolved: Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) — no pattern-library selector and no semantic vocabulary term resolved it to a named capability.</div><div class='env-info'>&#9888; Recommendation: No semantic guess was inferred from its label/evidence — review discovery.feature_vocabulary's vocabulary list for a gap before adding a dedicated pattern. Still existence-validated in the meantime.</div></div>
+<div class='mod-block'><h3>controls:Go to Customise <span style='font-size:11px;color:#94a3b8'>(kind: interactive_cluster, confidence: 0.4)</span></h3><div class='env-info'>DOM location: div[class="next-tab-btn"]</div><div class='env-info'>Screenshot: not captured</div><div class='env-info'>Evidence: Go to Customise</div><div class='env-info'>Reason unresolved: Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) — no pattern-library selector and no semantic vocabulary term resolved it to a named capability.</div><div class='env-info'>&#9888; Recommendation: No semantic guess was inferred from its label/evidence — review discovery.feature_vocabulary's vocabulary list for a gap before adding a dedicated pattern. Still existence-validated in the meantime.</div></div>
+
+  <div class="section-title">Detailed Module Results</div>
+  
+<div class="mod-block">
+  <h3>Alpha &nbsp; <span class="badge badge-pass">PASS</span></h3>
+  <div><b style='font-size:12px;color:#c084fc'>DOM_BASELINE</b><div class='mod-grid' style='margin-top:6px'><div class='check'><span class='name'>DOM ready state</span><span class="badge badge-pass">PASS</span></div><div class='check'><span class='name'>No JS console errors</span><span class="badge badge-pass">PASS</span></div></div></div><br><div><b style='font-size:12px;color:#c084fc'>VARIANTS</b><div class='mod-grid' style='margin-top:6px'><div class='check'><span class='name'>select_variant</span><span class="badge badge-pass">PASS</span></div></div></div><br><div><b style='font-size:12px;color:#c084fc'>TOGGLE_GENERIC</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>ACCESSORIES</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>INTERIOR</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>INTERACTIVE_CLUSTER</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>TABS</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>HOTSPOTS</b><div class='mod-grid' style='margin-top:6px'></div></div><br><div><b style='font-size:12px;color:#c084fc'>WEBGL_RUNTIME</b><div class='mod-grid' style='margin-top:6px'></div></div><br>
+</div>
+
+  <div class="section-title">Environment</div>
+  <div class="mod-block">
+    <div class="env-info">Platform: Windows 10.0.26200</div>
+    <div class="env-info">Python: 3.13.14</div>
+    <div class="env-info">Browser: chrome</div>
+    <div class="env-info">URL: https://www.nexaexperience.com/configurator/e-vitara</div>
+    <div class="env-info">Parallel Browsers: 1</div>
+    <div class="env-info">Debug Mode: True</div>
+  </div>
+
+</div>
+<footer>UCIP — Universal Configurator Intelligence Platform (MCAP engine) &nbsp;|&nbsp; Generated 2026-08-05 00:26:58</footer>
+</body>
+</html>

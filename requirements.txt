@@ -1,0 +1,46 @@
+# ==============================================================================
+# MCAP v2 — Configurator Automation Framework
+# requirements.txt  —  Python 3.13+
+#
+# Install:
+#   pip install -r requirements.txt
+#
+# Dev extras (linting / formatting / dead code / vulnerability / security):
+#   pip install -r requirements.txt flake8==7.1.1 black==24.10.0 vulture==2.16 pip-audit bandit
+# ==============================================================================
+
+# ── Web Automation ─────────────────────────────────────────────────────────────
+# selenium is retained (not yet removable) only because ~53 not-yet-migrated
+# files still import it directly (tracked by
+# tests/regression/test_selenium_migration_ratchet.py). It is used only by
+# those files now — runner/browser_manager.py, utils/waits.py, and
+# pages/base_page.py have moved to Playwright as of Phase 1 (Chassis).
+# Dropped for good once the ratchet list reaches zero (final Cleanup phase).
+selenium==4.25.0
+playwright==1.61.0
+
+# ── System Metrics (CPU / RAM displayed in reports) ────────────────────────────
+psutil==6.1.0
+
+# ── Console Formatting ─────────────────────────────────────────────────────────
+colorama==0.4.6
+prettytable==3.11.0
+
+# ── Date / Time Utilities ──────────────────────────────────────────────────────
+python-dateutil==2.9.0.post0
+
+# ── Type-Hint Back-ports (Python 3.13 compatibility layer) ─────────────────────
+typing-extensions==4.12.2
+
+# ── CI/CD Test Runner ──────────────────────────────────────────────────────────
+pytest==9.1.1
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+pytest-cov==7.1.0
+
+# ── Dev Only — Linting, Formatting, Dead Code, Vulnerability, Security ───────
+# flake8==7.1.1
+# black==24.10.0
+# vulture==2.16
+# pip-audit
+# bandit

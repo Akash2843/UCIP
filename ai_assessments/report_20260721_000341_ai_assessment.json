@@ -1,0 +1,19 @@
+{
+  "source_report": "C:\\Users\\akash.p\\Desktop\\LEARNING\\WORKING DAILY\\Universal Configurator Intelligence Platform V2\\reports\\report_20260721_000341.json",
+  "generated_at": "2026-07-21T12:04:37.552745",
+  "detectors_run": [
+    "detect_confirmed_regressions",
+    "detect_dom_webgl_contradiction",
+    "detect_variant_status_outlier",
+    "detect_silent_evidence_gap"
+  ],
+  "detectors_failed": [],
+  "finding_count": 0,
+  "severity_counts": {
+    "info": 0,
+    "notice": 0,
+    "warning": 0,
+    "critical": 0
+  },
+  "findings": []
+}

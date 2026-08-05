@@ -1,0 +1,3988 @@
+{
+  "meta": {
+    "url": "https://www.nexaexperience.com/configurator/e-vitara",
+    "run_start": "2026-08-04T12:22:24.689709",
+    "run_end": "2026-08-04T12:24:14.715030",
+    "duration_s": 110.03,
+    "generated_at": "2026-08-04T12:24:14.887887"
+  },
+  "environment": {
+    "platform": "Windows",
+    "platform_version": "10.0.26200",
+    "python": "3.13.14",
+    "browser": "chrome",
+    "parallel_browsers": 1,
+    "debug_mode": true
+  },
+  "summary": {
+    "total_variants": 1,
+    "passed": 0,
+    "failed": 1,
+    "skipped": 0,
+    "warned": 0,
+    "pass_rate": "0.0%",
+    "once_per_run_steps": []
+  },
+  "variants": [
+    {
+      "variant": "Alpha",
+      "browser_id": 1,
+      "synthetic": false,
+      "status": "FAIL",
+      "duration_s": 81.63,
+      "start": "2026-08-04T12:22:52.741996",
+      "end": "2026-08-04T12:24:14.370558",
+      "error": null,
+      "js_errors": [
+        "[alloy] The library must be configured first. Please do so by executing the configure command.",
+        "Loading the image 'https://match.adsrvr.org/track/cmf/generic?ttd_pid=aam&gdpr=0&gdpr_consent=&domain=www.nexaexperience.com&ttd_tpi=1' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.nexaexperience.com https://*.marutisuzuki.com https://*.marutisuzukitruevalue.com https://*.marutisuzukidrivingschool.com https://*.onlineautoauctionplatform.com https://edge.adobedc.net https://8779094.fls.doubleclick.net https://centralindia.api.cognitive.microsoft.com https://centralindia.tts.speech.microsoft.com https://directline.botframework.com wss://directline.botframework.com https://*.mappls.com https://*.mapmyindia.com https://az-si-cdn-carconfig-prd-01.azureedge.net https://7460ad82845941c68bf6544a02108890.centralindia.azure.elastic-cloud.com:9243/prod-nexa-main-index/_search https://*.marutisuzukisubscribe.com https://cognito-idp.ap-south-1.amazonaws.com https://www.cf.msilcrm.co.in https://jn0nyy4gc1.execute-api.ap-south-1.amazonaws.com https://*.scene7.com https://rum.hlx.page https://documentcloud.adobe.com https://viewlicense.adobe.io https://unpkg.com/detect-gpu@2.0.3/dist/benchmarks/d-intel.json https://*.everesttech.net https://www.googletagmanager.com https://www.google.com https://www.google.co.in https://google.com https://fonts.googleapis.com https://maps.googleapis.com https://maps.gstatic.com https://fonts.gstatic.com https://zykrr.io https://survey.zykrr.com https://*.doubleclick.net https://*.adobedtm.com https://connect.facebook.net https://ajax.googleapis.com https://analytics.google.com https://www.facebook.com https://*.s3.ap-south-1.amazonaws.com https://d3hk6lmoy65u9q.cloudfront.net https://d2wd13clxgj2xi.cloudfront.net https://dpy2n2krbua8l.cloudfront.net https://d2axjpyjxgu5q2.cloudfront.net https://signals.comolho.com https://drlg09b7vz6be.cloudfront.net https://msil-finance.iamdave.ai https://consentium.s3.us-east-1.amazonaws.com  https://*.youtube.com https://youtube.com https://*.contentsquare.net *.contentsquare.com wss://centralindia.stt.speech.microsoft.com https://az-ci-afdep-askai-01-fuhrd3h4a6dmbuep.a01.azurefd.net https://api.marutisuzukidataverse.com https://*.demdex.net https://experience.adobe.net https://d3mey6isb8np59.cloudfront.net https://www.nexadealershipapp.com https://ipapi.co data: blob:\". Note that 'img-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked.",
+        "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+        "Cannot read properties of null (reading 'texture')"
+      ],
+      "modules": {
+        "dom_baseline": {
+          "status": "PASS",
+          "duration_s": 0.052,
+          "checks": [
+            {
+              "name": "DOM ready state",
+              "status": "PASS",
+              "expected": null,
+              "actual": "complete",
+              "reason": "",
+              "duration_ms": 0
+            },
+            {
+              "name": "No JS console errors",
+              "status": "PASS",
+              "expected": null,
+              "actual": null,
+              "reason": "",
+              "duration_ms": 0
+            }
+          ],
+          "js_errors": [
+            "[alloy] The library must be configured first. Please do so by executing the configure command.",
+            "Loading the image 'https://match.adsrvr.org/track/cmf/generic?ttd_pid=aam&gdpr=0&gdpr_consent=&domain=www.nexaexperience.com&ttd_tpi=1' violates the following Content Security Policy directive: \"default-src 'self' 'unsafe-eval' 'unsafe-inline' https://*.nexaexperience.com https://*.marutisuzuki.com https://*.marutisuzukitruevalue.com https://*.marutisuzukidrivingschool.com https://*.onlineautoauctionplatform.com https://edge.adobedc.net https://8779094.fls.doubleclick.net https://centralindia.api.cognitive.microsoft.com https://centralindia.tts.speech.microsoft.com https://directline.botframework.com wss://directline.botframework.com https://*.mappls.com https://*.mapmyindia.com https://az-si-cdn-carconfig-prd-01.azureedge.net https://7460ad82845941c68bf6544a02108890.centralindia.azure.elastic-cloud.com:9243/prod-nexa-main-index/_search https://*.marutisuzukisubscribe.com https://cognito-idp.ap-south-1.amazonaws.com https://www.cf.msilcrm.co.in https://jn0nyy4gc1.execute-api.ap-south-1.amazonaws.com https://*.scene7.com https://rum.hlx.page https://documentcloud.adobe.com https://viewlicense.adobe.io https://unpkg.com/detect-gpu@2.0.3/dist/benchmarks/d-intel.json https://*.everesttech.net https://www.googletagmanager.com https://www.google.com https://www.google.co.in https://google.com https://fonts.googleapis.com https://maps.googleapis.com https://maps.gstatic.com https://fonts.gstatic.com https://zykrr.io https://survey.zykrr.com https://*.doubleclick.net https://*.adobedtm.com https://connect.facebook.net https://ajax.googleapis.com https://analytics.google.com https://www.facebook.com https://*.s3.ap-south-1.amazonaws.com https://d3hk6lmoy65u9q.cloudfront.net https://d2wd13clxgj2xi.cloudfront.net https://dpy2n2krbua8l.cloudfront.net https://d2axjpyjxgu5q2.cloudfront.net https://signals.comolho.com https://drlg09b7vz6be.cloudfront.net https://msil-finance.iamdave.ai https://consentium.s3.us-east-1.amazonaws.com  https://*.youtube.com https://youtube.com https://*.contentsquare.net *.contentsquare.com wss://centralindia.stt.speech.microsoft.com https://az-ci-afdep-askai-01-fuhrd3h4a6dmbuep.a01.azurefd.net https://api.marutisuzukidataverse.com https://*.demdex.net https://experience.adobe.net https://d3mey6isb8np59.cloudfront.net https://www.nexadealershipapp.com https://ipapi.co data: blob:\". Note that 'img-src' was not explicitly set, so 'default-src' is used as a fallback. The action has been blocked.",
+            "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glTexStorage2D: Invalid compressed image size.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range.",
+            "[.WebGL-0x61401c56600] GL_INVALID_OPERATION: glCompressedTexSubImage2D: Level of detail outside of range."
+          ],
+          "error": null
+        },
+        "variants": {
+          "status": "PASS",
+          "duration_s": 16.401,
+          "checks": [
+            {
+              "name": "select_variant",
+              "status": "PASS"
+            }
+          ],
+          "js_errors": [
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead"
+          ],
+          "error": null
+        },
+        "colors": {
+          "status": "PASS",
+          "duration_s": 8.916,
+          "checks": [
+            {
+              "name": "\u2060Land Breeze Green with Bluish Black Roof",
+              "status": "PASS"
+            },
+            {
+              "name": "Splendid Silver with Bluish Black Roof",
+              "status": "PASS"
+            },
+            {
+              "name": "Opulent Red with Bluish Black Roof",
+              "status": "PASS"
+            },
+            {
+              "name": "Arctic White with Bluish Black Roof",
+              "status": "PASS"
+            },
+            {
+              "name": "Celestial Blue",
+              "status": "PASS"
+            },
+            {
+              "name": "Grandeur Grey",
+              "status": "PASS"
+            },
+            {
+              "name": "Splendid Silver",
+              "status": "PASS"
+            },
+            {
+              "name": "Arctic White",
+              "status": "PASS"
+            },
+            {
+              "name": "Opulent Red",
+              "status": "PASS"
+            },
+            {
+              "name": "Bluish Black",
+              "status": "PASS"
+            }
+          ],
+          "js_errors": [
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead"
+          ],
+          "error": null
+        },
+        "environment": {
+          "status": "PASS",
+          "duration_s": 38.341,
+          "checks": [
+            {
+              "name": "day",
+              "status": "PASS"
+            },
+            {
+              "name": "night",
+              "status": "PASS"
+            },
+            {
+              "name": "studio",
+              "status": "PASS"
+            }
+          ],
+          "js_errors": [
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead",
+            "\ud83d\ude80 container.buildInfo.environment is deprecated.Please use `container.environment.stage` instead"
+          ],
+          "error": null
+        },
+        "doors": {
+          "status": "FAIL",
+          "duration_s": 0.238,
+          "checks": [],
+          "js_errors": [
+            "Cannot read properties of null (reading 'texture')"
+          ],
+          "error": "Page.wait_for_selector: Target page, context or browser has been closed"
+        },
+        "windows": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "orvm": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "lights": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "wheels": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "toggle_generic": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "accessories": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "interior": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "interactive_cluster": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "tabs": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "hotspots": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        },
+        "runtime_api": {
+          "status": "FAIL",
+          "duration_s": 0.818,
+          "checks": [
+            {
+              "name": "getAccData",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getAccessoriesAttachedToCam",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getAccessoriesIDAttachedToCam",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getAccessoryGroups",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getAllAccessories",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getAllActiveAccessories",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getBackgroundGroundColor",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getBackgroundSkyColor",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraData",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraFOV",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraList",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraLookAt",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraPosition",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraRotation",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCameraSphericalRotation",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getColorData",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getColorList",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCurrentCameraData",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getCurrentVariant",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getDevice",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getFTFFXList",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getGPUMemory",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getGSAP",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getHpCanvasPosition",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getModel",
+              "status": "SKIP",
+              "reason": "excluded by this session's shared slow-getter registry (discovery/verification.py::_slow_getters_for) \u2014 proved pathologically slow earlier this session"
+            },
+            {
+              "name": "getModelAnimations",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getPoolMaterialConfig",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getPoolTextures",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getRatio",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getRenderer",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getRendererInfo",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getScene",
+              "status": "SKIP",
+              "reason": "excluded by this session's shared slow-getter registry (discovery/verification.py::_slow_getters_for) \u2014 proved pathologically slow earlier this session"
+            },
+            {
+              "name": "getVariantData",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "getVariantList",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "hasOwnProperty",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "isLightsOn",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "isPrototypeOf",
+              "status": "FAIL",
+              "reason": "Page.evaluate: Target page, context or browser has been closed"
+            },
+            {
+              "name": "toggleAnimation",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleAnimationList",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleDoors",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleLights",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleMove",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleORVM",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleRotation",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleSunroof",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleWheel",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "toggleWindow",
+              "status": "SKIP",
+              "reason": "call raised when invoked without a real argument \u2014 not a simple state-flip toggle this generator can call meaningfully"
+            },
+            {
+              "name": "ChangeEnv(day)",
+              "status": "FAIL",
+              "reason": "no observable effect"
+            },
+            {
+              "name": "ChangeEnv(night)",
+              "status": "FAIL",
+              "reason": "no observable effect"
+            },
+            {
+              "name": "ChangeEnv(studio)",
+              "status": "FAIL",
+              "reason": "no observable effect"
+            }
+          ],
+          "js_errors": [],
+          "error": null
+        },
+        "webgl_runtime": {
+          "status": "SKIP",
+          "duration_s": 0.0,
+          "checks": [],
+          "js_errors": [],
+          "error": null
+        }
+      }
+    }
+  ],
+  "website_blueprint": {
+    "url": "https://www.nexaexperience.com/configurator/e-vitara",
+    "title": "Configure and Personalize your Maruti Suzuki NEXA E Vitara",
+    "timestamp": "2026-08-04T12:22:52.730293",
+    "variants": [
+      "Alpha",
+      "Zeta",
+      "Delta"
+    ],
+    "variant_count": 3,
+    "one3d": {
+      "present": true,
+      "alias": "ONE3D",
+      "global_name": "ONE3D",
+      "detection": "heuristic_scan",
+      "score": 73,
+      "variant_list": [
+        "STUDIO_BG",
+        "DAY_BG",
+        "NIGHT_BG",
+        "ALPHA",
+        "ZETA",
+        "DELTA"
+      ],
+      "color_count": 9,
+      "camera_count": 24,
+      "api_inventory": {
+        "methods": [
+          "CaptureExtIntShotWithResize",
+          "ChangeEnv",
+          "__defineGetter__",
+          "__defineSetter__",
+          "__lookupGetter__",
+          "__lookupSetter__",
+          "addAccessorie",
+          "addAccessory",
+          "addAccessoryMesh",
+          "addNewAccessory",
+          "backseatView",
+          "buttonEventListener",
+          "buttonHoverEvent",
+          "buttonHoverEventListener",
+          "buttonHoverOutEventListener",
+          "camTweenTo",
+          "cameraAllowUserControl",
+          "cameraEnableZoom",
+          "cameraJson",
+          "cameraOffset",
+          "captureScreenshot",
+          "changeColor",
+          "changeVariant",
+          "closeFeatureView",
+          "configuratorView",
+          "createTutorialUI",
+          "disabeFrameFreeze",
+          "disableAllButtons",
+          "disableWindowResize",
+          "dispose",
+          "downloadImage",
+          "enableAllButtons",
+          "enableFrameFreeze",
+          "enableWindowResize",
+          "exitAccessoriesView",
+          "exitAccessoryView",
+          "exitCinematic",
+          "exteriorView",
+          "fitToCam",
+          "forceResetMicroInteraction",
+          "frontseatView",
+          "fullscreenMode",
+          "getAccData",
+          "getAccessoriesAttachedToCam",
+          "getAccessoriesIDAttachedToCam",
+          "getAccessoryGroups",
+          "getAddedAccList",
+          "getAllAccessories",
+          "getAllActiveAccessories",
+          "getBackgroundGroundColor",
+          "getBackgroundSkyColor",
+          "getCameraData",
+          "getCameraFOV",
+          "getCameraList",
+          "getCameraLookAt",
+          "getCameraPosition",
+          "getCameraRotation",
+          "getCameraSphericalRotation",
+          "getCameraZoom",
+          "getColorData",
+          "getColorList",
+          "getCurrentCameraData",
+          "getCurrentVariant",
+          "getDevice",
+          "getFTFFXList",
+          "getFTFFXSettings",
+          "getFilteredAddedAccList",
+          "getGLTFLoader",
+          "getGPUMemory",
+          "getGSAP",
+          "getHpCanvasPosition",
+          "getModel",
+          "getModelAnimations",
+          "getPoolMaterialConfig",
+          "getPoolTextures",
+          "getRatio",
+          "getRenderer",
+          "getRendererInfo",
+          "getScene",
+          "getVariantData",
+          "getVariantList",
+          "handAnimation",
+          "handAnimation_stop",
+          "handleDeviceOrientation",
+          "hasOwnProperty",
+          "hideAccessory",
+          "hideAccessoryGroup",
+          "hideAccessoryList",
+          "hideAddedAccessories",
+          "hideAllButtons",
+          "hideButton",
+          "hideButtonList",
+          "hideButtonsByType",
+          "hideButtonsExterior",
+          "hideButtonsInterior",
+          "interiorView",
+          "isDoorOpen",
+          "isLightsOn",
+          "isPrototypeOf",
+          "isSunroofOpen",
+          "isonOpen",
+          "loadAnimationModel",
+          "loopRotationStart",
+          "loopRotationStop",
+          "nextEnvironment",
+          "onHideLoading",
+          "onResizeWindow",
+          "onShowLoading",
+          "one3dScneVideoEnd",
+          "one3dScneVideoStart",
+          "one3dVideoEnd",
+          "one3dVideoStart",
+          "one3d_fullscreen",
+          "orderByAccessoryName",
+          "orderSceneByIndex",
+          "playAnimationActionTo",
+          "playFTF",
+          "playFTFList",
+          "playFTFbyName",
+          "playFTFbyNameList",
+          "playFTFbyNameSequence",
+          "positionModelAnimation",
+          "propertyIsEnumerable",
+          "refreshFrameFreeze",
+          "removeAccessories",
+          "removeAccessory",
+          "removeAllAccessories",
+          "removeAnimationModel",
+          "removecameratutorial",
+          "resetAnimationAction",
+          "resetContents",
+          "resize",
+          "resizeHp",
+          "resizeWindow",
+          "rotationModelAnimation",
+          "screenshot",
+          "screenshottoBase64",
+          "setAA",
+          "setAAMode",
+          "setAccessorieCamera",
+          "setAccessoryCamera",
+          "setAnimBrightnessContrast",
+          "setAnimEmissiveIntensity",
+          "setAnimEnvMapIntensity",
+          "setAnimExposure",
+          "setAnimGamma",
+          "setAnimHDROffset",
+          "setAnimSaturation",
+          "setAnimTemperature",
+          "setAnimVibration",
+          "setAnimation",
+          "setAnimationList",
+          "setBackgroundColor",
+          "setCamera",
+          "setCameraFOV",
+          "setCameraLookAt",
+          "setCameraPosition",
+          "setCameraRotation",
+          "setCameraRotationSpeed",
+          "setCameraSphericalRotation",
+          "setCameraZoom",
+          "setEnvironment",
+          "setExternalUpdate",
+          "setHorizontalLock",
+          "setMove",
+          "setPaint",
+          "setPaintMulti",
+          "setRatio",
+          "setResetClearColor",
+          "setRotation",
+          "setSSRMode",
+          "setSSRResolution",
+          "setSize",
+          "setTAADrawCount",
+          "showAccessory",
+          "showAccessoryGroup",
+          "showAccessoryList",
+          "showAddedAccessories",
+          "showAllButtons",
+          "showButton",
+          "showButtonDebug",
+          "showButtonList",
+          "showButtonsByType",
+          "showButtonsExterior",
+          "showButtonsInterior",
+          "showCubeReflection",
+          "showFeaturePoint",
+          "showGlow",
+          "start",
+          "startCinematic",
+          "startTutorial",
+          "stop",
+          "switchAccessory",
+          "switchAccessoryGroup",
+          "timelinePlay",
+          "timelinePlayList",
+          "timelinePlayMovie",
+          "timelinePlayReverse",
+          "timelineStopAll",
+          "timelineToggle",
+          "toLocaleString",
+          "toString",
+          "toggleAnimation",
+          "toggleAnimationList",
+          "toggleDoors",
+          "toggleLights",
+          "toggleMove",
+          "toggleORVM",
+          "toggleRotation",
+          "toggleSunroof",
+          "toggleWheel",
+          "toggleWindow",
+          "tweenAnimation",
+          "tweenAnimationList",
+          "tweenBackgroundColor",
+          "tweenMove",
+          "tweenRotation",
+          "tweenToCamera",
+          "tweenToCameraSpherical",
+          "valueOf",
+          "viewFeatureHotspot",
+          "visualizerView",
+          "zoomAnimation",
+          "zoomAnimation_stop"
+        ],
+        "properties": [
+          "__proto__",
+          "webglRoot"
+        ],
+        "method_count": 224
+      }
+    },
+    "runtime_api": {
+      "present": true,
+      "alias": "ONE3D",
+      "global_name": "ONE3D",
+      "detection": "heuristic_scan",
+      "score": 73,
+      "variant_list": [
+        "STUDIO_BG",
+        "DAY_BG",
+        "NIGHT_BG",
+        "ALPHA",
+        "ZETA",
+        "DELTA"
+      ],
+      "color_count": 9,
+      "camera_count": 24,
+      "api_inventory": {
+        "methods": [
+          "CaptureExtIntShotWithResize",
+          "ChangeEnv",
+          "__defineGetter__",
+          "__defineSetter__",
+          "__lookupGetter__",
+          "__lookupSetter__",
+          "addAccessorie",
+          "addAccessory",
+          "addAccessoryMesh",
+          "addNewAccessory",
+          "backseatView",
+          "buttonEventListener",
+          "buttonHoverEvent",
+          "buttonHoverEventListener",
+          "buttonHoverOutEventListener",
+          "camTweenTo",
+          "cameraAllowUserControl",
+          "cameraEnableZoom",
+          "cameraJson",
+          "cameraOffset",
+          "captureScreenshot",
+          "changeColor",
+          "changeVariant",
+          "closeFeatureView",
+          "configuratorView",
+          "createTutorialUI",
+          "disabeFrameFreeze",
+          "disableAllButtons",
+          "disableWindowResize",
+          "dispose",
+          "downloadImage",
+          "enableAllButtons",
+          "enableFrameFreeze",
+          "enableWindowResize",
+          "exitAccessoriesView",
+          "exitAccessoryView",
+          "exitCinematic",
+          "exteriorView",
+          "fitToCam",
+          "forceResetMicroInteraction",
+          "frontseatView",
+          "fullscreenMode",
+          "getAccData",
+          "getAccessoriesAttachedToCam",
+          "getAccessoriesIDAttachedToCam",
+          "getAccessoryGroups",
+          "getAddedAccList",
+          "getAllAccessories",
+          "getAllActiveAccessories",
+          "getBackgroundGroundColor",
+          "getBackgroundSkyColor",
+          "getCameraData",
+          "getCameraFOV",
+          "getCameraList",
+          "getCameraLookAt",
+          "getCameraPosition",
+          "getCameraRotation",
+          "getCameraSphericalRotation",
+          "getCameraZoom",
+          "getColorData",
+          "getColorList",
+          "getCurrentCameraData",
+          "getCurrentVariant",
+          "getDevice",
+          "getFTFFXList",
+          "getFTFFXSettings",
+          "getFilteredAddedAccList",
+          "getGLTFLoader",
+          "getGPUMemory",
+          "getGSAP",
+          "getHpCanvasPosition",
+          "getModel",
+          "getModelAnimations",
+          "getPoolMaterialConfig",
+          "getPoolTextures",
+          "getRatio",
+          "getRenderer",
+          "getRendererInfo",
+          "getScene",
+          "getVariantData",
+          "getVariantList",
+          "handAnimation",
+          "handAnimation_stop",
+          "handleDeviceOrientation",
+          "hasOwnProperty",
+          "hideAccessory",
+          "hideAccessoryGroup",
+          "hideAccessoryList",
+          "hideAddedAccessories",
+          "hideAllButtons",
+          "hideButton",
+          "hideButtonList",
+          "hideButtonsByType",
+          "hideButtonsExterior",
+          "hideButtonsInterior",
+          "interiorView",
+          "isDoorOpen",
+          "isLightsOn",
+          "isPrototypeOf",
+          "isSunroofOpen",
+          "isonOpen",
+          "loadAnimationModel",
+          "loopRotationStart",
+          "loopRotationStop",
+          "nextEnvironment",
+          "onHideLoading",
+          "onResizeWindow",
+          "onShowLoading",
+          "one3dScneVideoEnd",
+          "one3dScneVideoStart",
+          "one3dVideoEnd",
+          "one3dVideoStart",
+          "one3d_fullscreen",
+          "orderByAccessoryName",
+          "orderSceneByIndex",
+          "playAnimationActionTo",
+          "playFTF",
+          "playFTFList",
+          "playFTFbyName",
+          "playFTFbyNameList",
+          "playFTFbyNameSequence",
+          "positionModelAnimation",
+          "propertyIsEnumerable",
+          "refreshFrameFreeze",
+          "removeAccessories",
+          "removeAccessory",
+          "removeAllAccessories",
+          "removeAnimationModel",
+          "removecameratutorial",
+          "resetAnimationAction",
+          "resetContents",
+          "resize",
+          "resizeHp",
+          "resizeWindow",
+          "rotationModelAnimation",
+          "screenshot",
+          "screenshottoBase64",
+          "setAA",
+          "setAAMode",
+          "setAccessorieCamera",
+          "setAccessoryCamera",
+          "setAnimBrightnessContrast",
+          "setAnimEmissiveIntensity",
+          "setAnimEnvMapIntensity",
+          "setAnimExposure",
+          "setAnimGamma",
+          "setAnimHDROffset",
+          "setAnimSaturation",
+          "setAnimTemperature",
+          "setAnimVibration",
+          "setAnimation",
+          "setAnimationList",
+          "setBackgroundColor",
+          "setCamera",
+          "setCameraFOV",
+          "setCameraLookAt",
+          "setCameraPosition",
+          "setCameraRotation",
+          "setCameraRotationSpeed",
+          "setCameraSphericalRotation",
+          "setCameraZoom",
+          "setEnvironment",
+          "setExternalUpdate",
+          "setHorizontalLock",
+          "setMove",
+          "setPaint",
+          "setPaintMulti",
+          "setRatio",
+          "setResetClearColor",
+          "setRotation",
+          "setSSRMode",
+          "setSSRResolution",
+          "setSize",
+          "setTAADrawCount",
+          "showAccessory",
+          "showAccessoryGroup",
+          "showAccessoryList",
+          "showAddedAccessories",
+          "showAllButtons",
+          "showButton",
+          "showButtonDebug",
+          "showButtonList",
+          "showButtonsByType",
+          "showButtonsExterior",
+          "showButtonsInterior",
+          "showCubeReflection",
+          "showFeaturePoint",
+          "showGlow",
+          "start",
+          "startCinematic",
+          "startTutorial",
+          "stop",
+          "switchAccessory",
+          "switchAccessoryGroup",
+          "timelinePlay",
+          "timelinePlayList",
+          "timelinePlayMovie",
+          "timelinePlayReverse",
+          "timelineStopAll",
+          "timelineToggle",
+          "toLocaleString",
+          "toString",
+          "toggleAnimation",
+          "toggleAnimationList",
+          "toggleDoors",
+          "toggleLights",
+          "toggleMove",
+          "toggleORVM",
+          "toggleRotation",
+          "toggleSunroof",
+          "toggleWheel",
+          "toggleWindow",
+          "tweenAnimation",
+          "tweenAnimationList",
+          "tweenBackgroundColor",
+          "tweenMove",
+          "tweenRotation",
+          "tweenToCamera",
+          "tweenToCameraSpherical",
+          "valueOf",
+          "viewFeatureHotspot",
+          "visualizerView",
+          "zoomAnimation",
+          "zoomAnimation_stop"
+        ],
+        "properties": [
+          "__proto__",
+          "webglRoot"
+        ],
+        "method_count": 224
+      }
+    },
+    "framework": {
+      "frameworks": [
+        "unknown"
+      ],
+      "shadow_dom_hosts": 0,
+      "lazy_loaded_images": 31,
+      "canvases": 1,
+      "webgl_canvases": 1,
+      "iframes": 1
+    },
+    "region": {
+      "landmark_count": 2,
+      "structural_chrome_count": 0,
+      "total_chrome_elements": 2,
+      "configurator_region": "div#one3d"
+    },
+    "variant_map": {
+      "Alpha": {
+        "source": "msil_nexa"
+      },
+      "Zeta": {
+        "source": "msil_nexa"
+      },
+      "Delta": {
+        "source": "msil_nexa"
+      }
+    },
+    "phases": [
+      {
+        "name": "stabilize",
+        "status": "ok",
+        "duration_s": 3.17,
+        "summary": "page reached stable state",
+        "error": ""
+      },
+      {
+        "name": "website_fingerprinting",
+        "status": "ok",
+        "duration_s": 0.066,
+        "summary": "frameworks=['unknown'] shadow_dom_hosts=0 canvases=1 (webgl=1)",
+        "error": ""
+      },
+      {
+        "name": "region_segmentation",
+        "status": "ok",
+        "duration_s": 0.087,
+        "summary": "2 landmark + 0 structural chrome; configurator region: div#one3d",
+        "error": ""
+      },
+      {
+        "name": "runtime_api_detection",
+        "status": "ok",
+        "duration_s": 0.348,
+        "summary": "window.ONE3D (vocabulary score=73)",
+        "error": ""
+      },
+      {
+        "name": "semantic_discovery",
+        "status": "ok",
+        "duration_s": 0.167,
+        "summary": "23 component(s) discovered",
+        "error": ""
+      },
+      {
+        "name": "variant_discovery",
+        "status": "ok",
+        "duration_s": 3.039,
+        "summary": "3 variant(s)",
+        "error": ""
+      },
+      {
+        "name": "component_enrichment",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "nothing to enrich",
+        "error": ""
+      },
+      {
+        "name": "learning_persistence",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "learning mode disabled",
+        "error": ""
+      },
+      {
+        "name": "capability_planning",
+        "status": "ok",
+        "duration_s": 0.001,
+        "summary": "23 step(s), 0 unsupported, 0 unmatched",
+        "error": ""
+      }
+    ],
+    "components": [
+      {
+        "kind": "dom_baseline",
+        "source": "pattern",
+        "confidence": 1.0,
+        "count": 1,
+        "selectors": {},
+        "sample_attrs": {},
+        "label": "DOM_BASELINE",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "always_on"
+      },
+      {
+        "kind": "colors",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "expand_arrow": ".color__selector .arrow-icon",
+          "collapse_btn": "button.down-arrow-btn",
+          "color_radio": "label.color-radio",
+          "color_input": "input[name='carColor']",
+          "selected_name": ".selected-color-name",
+          "name_attrs": [
+            "data-color",
+            "value",
+            "aria-label",
+            "title",
+            "id"
+          ]
+        },
+        "sample_attrs": {},
+        "label": "COLOR",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "variants",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "expand_btn": "button.variant__expand-icon",
+          "change_btn_xpath": "//button[contains(text(),'Change Variant')]",
+          "variant_card": ".variant",
+          "chip": ".chip",
+          "chip_active": ".chip--success",
+          "confirm_xpath": "//button[contains(text(),'Confirm Variant')]",
+          "customise_xpath": "//*[text()='Customise']",
+          "explore_xpath": "//span[normalize-space()='Explore']"
+        },
+        "sample_attrs": {},
+        "label": "VARIANT",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "environment",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "panel_btn": "button.interaction__picture-btn",
+          "card_css": "div.card[data-card='{env}']",
+          "active_class": "active",
+          "loading_screen": ".loading-screen",
+          "environments": [
+            "day",
+            "night",
+            "studio"
+          ]
+        },
+        "sample_attrs": {},
+        "label": "ENVIRONMENT",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "interior",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "tab": "button.interaction__int-btn",
+          "seat_switch": ".switch-btn"
+        },
+        "sample_attrs": {},
+        "label": "INTERIOR",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "accessories",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 2,
+        "selectors": {
+          "expand_btn": "button.accessories__expand-icon",
+          "item": ".accessory-item",
+          "heading": ".accessory-heading",
+          "price": ".accessory-price",
+          "add_btn": "button.accessory-action",
+          "count_minus": "button.count-action",
+          "load_more": "button.load-more-button",
+          "entry_xpath": "//*[text()='Customise']"
+        },
+        "sample_attrs": {},
+        "label": "ACCESSORIES",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "doors",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__doors-btn",
+            "button.interaction__door-btn",
+            "button[class*='doors']",
+            "button[class*='door']",
+            "[data-interaction='doors']",
+            "[data-action='toggle-doors']",
+            ".doors-toggle",
+            ".door-toggle"
+          ],
+          "matched": "button.interaction__doors-btn",
+          "off_tooltip": "Open Door",
+          "on_tooltip": "Close Door",
+          "hotspot_mode": false,
+          "module_name": "DOORS"
+        },
+        "sample_attrs": {},
+        "label": "DOORS",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "windows",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__windows-btn",
+            "button.interaction__window-btn",
+            "button[class*='windows']",
+            "button[class*='window']",
+            "[data-interaction='windows']",
+            "[data-action='toggle-windows']",
+            ".windows-toggle",
+            ".window-toggle"
+          ],
+          "matched": "button.interaction__window-btn",
+          "off_tooltip": "Open Window",
+          "on_tooltip": "Close Window",
+          "hotspot_mode": false,
+          "module_name": "WINDOWS"
+        },
+        "sample_attrs": {},
+        "label": "WINDOWS",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "orvm",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__orvms-btn",
+            "button.interaction__orvm-btn",
+            "button[class*='orvm']",
+            "button[class*='mirror']",
+            "[data-interaction='orvms']",
+            "[data-action='toggle-orvms']",
+            ".orvm-toggle"
+          ],
+          "matched": "button.interaction__orvms-btn",
+          "off_tooltip": "Close Orvm",
+          "on_tooltip": "Open Orvm",
+          "hotspot_mode": false,
+          "module_name": "ORVM"
+        },
+        "sample_attrs": {},
+        "label": "ORVM",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "lights",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__lights-btn"
+          ],
+          "matched": "button.interaction__lights-btn",
+          "off_tooltip": "Turn On Lights",
+          "on_tooltip": "Turn Off Lights",
+          "hotspot_mode": false,
+          "module_name": "LIGHTS"
+        },
+        "sample_attrs": {},
+        "label": "LIGHTS",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "wheels",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__wheels-btn"
+          ],
+          "matched": "button.interaction__wheels-btn",
+          "off_tooltip": "Turn Wheel",
+          "on_tooltip": "Align Wheel",
+          "hotspot_mode": false,
+          "module_name": "WHEELS"
+        },
+        "sample_attrs": {},
+        "label": "WHEELS",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "hotspots",
+        "source": "pattern",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {
+          "selectors": [
+            "button.interaction__hotspot-btn"
+          ],
+          "matched": "button.interaction__hotspot-btn",
+          "off_tooltip": "Hotspot ON/OFF",
+          "on_tooltip": "Hotspot ON/OFF",
+          "hotspot_mode": true,
+          "module_name": "HOTSPOT"
+        },
+        "sample_attrs": {},
+        "label": "HOTSPOT",
+        "region": "configurator",
+        "evidence": [],
+        "semantic_kind": "",
+        "verification_method": "pattern_dom_match"
+      },
+      {
+        "kind": "runtime_api",
+        "source": "runtime",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {},
+        "sample_attrs": {},
+        "label": "RUNTIME_API",
+        "region": "configurator",
+        "evidence": [
+          "global:ONE3D"
+        ],
+        "semantic_kind": "",
+        "verification_method": "api_inventory"
+      },
+      {
+        "kind": "webgl_runtime",
+        "source": "runtime",
+        "confidence": 0.9,
+        "count": 1,
+        "selectors": {},
+        "sample_attrs": {},
+        "label": "WEBGL_RUNTIME",
+        "region": "configurator",
+        "evidence": [
+          "engine:threejs",
+          "context:webgl2"
+        ],
+        "semantic_kind": "",
+        "verification_method": "webgl_context_probe"
+      },
+      {
+        "kind": "toggle_generic",
+        "source": "heuristic",
+        "confidence": 0.6,
+        "count": 1,
+        "selectors": {
+          "css": "button[tooltip-target='Home view']",
+          "tooltip": "Home view",
+          "signal": "tooltip-target"
+        },
+        "sample_attrs": {},
+        "label": "toggle:Home view",
+        "region": "configurator",
+        "evidence": [
+          "Home view"
+        ],
+        "semantic_kind": "views",
+        "verification_method": "tooltip_evidence"
+      },
+      {
+        "kind": "toggle_generic",
+        "source": "heuristic",
+        "confidence": 0.6,
+        "count": 1,
+        "selectors": {
+          "css": "button[tooltip-target='Change environment']",
+          "tooltip": "Change environment",
+          "signal": "tooltip-target"
+        },
+        "sample_attrs": {},
+        "label": "toggle:Change environment",
+        "region": "configurator",
+        "evidence": [
+          "Change environment"
+        ],
+        "semantic_kind": "environment",
+        "verification_method": "tooltip_evidence"
+      },
+      {
+        "kind": "toggle_generic",
+        "source": "heuristic",
+        "confidence": 0.6,
+        "count": 1,
+        "selectors": {
+          "css": "button[tooltip-target='Screenshot']",
+          "tooltip": "Screenshot",
+          "signal": "tooltip-target"
+        },
+        "sample_attrs": {},
+        "label": "toggle:Screenshot",
+        "region": "configurator",
+        "evidence": [
+          "Screenshot"
+        ],
+        "semantic_kind": "",
+        "verification_method": "tooltip_evidence"
+      },
+      {
+        "kind": "toggle_generic",
+        "source": "heuristic",
+        "confidence": 0.6,
+        "count": 1,
+        "selectors": {
+          "css": "button[tooltip-target='Help: How to Use Configurator']",
+          "tooltip": "Help: How to Use Configurator",
+          "signal": "tooltip-target"
+        },
+        "sample_attrs": {},
+        "label": "toggle:Help: How to Use Configurator",
+        "region": "configurator",
+        "evidence": [
+          "Help: How to Use Configurator"
+        ],
+        "semantic_kind": "",
+        "verification_method": "tooltip_evidence"
+      },
+      {
+        "kind": "interactive_cluster",
+        "source": "heuristic",
+        "confidence": 0.4,
+        "count": 1,
+        "selectors": {
+          "css": "button[class=\"interaction__ext-btn active\"]"
+        },
+        "sample_attrs": {},
+        "label": "controls:Exterior",
+        "region": "configurator",
+        "evidence": [
+          "Exterior"
+        ],
+        "semantic_kind": "exterior",
+        "verification_method": "structural_heuristic"
+      },
+      {
+        "kind": "interactive_cluster",
+        "source": "heuristic",
+        "confidence": 0.4,
+        "count": 1,
+        "selectors": {
+          "css": "button[class=\"interaction__int-btn\"]"
+        },
+        "sample_attrs": {},
+        "label": "controls:Interior",
+        "region": "configurator",
+        "evidence": [
+          "Interior"
+        ],
+        "semantic_kind": "interior",
+        "verification_method": "structural_heuristic"
+      },
+      {
+        "kind": "interactive_cluster",
+        "source": "heuristic",
+        "confidence": 0.4,
+        "count": 1,
+        "selectors": {
+          "css": "span[class=\"tc-link\"]"
+        },
+        "sample_attrs": {},
+        "label": "controls:T&C",
+        "region": "configurator",
+        "evidence": [
+          "T&C"
+        ],
+        "semantic_kind": "",
+        "verification_method": "structural_heuristic"
+      },
+      {
+        "kind": "interactive_cluster",
+        "source": "heuristic",
+        "confidence": 0.4,
+        "count": 1,
+        "selectors": {
+          "css": "div[class=\"next-tab-btn\"]"
+        },
+        "sample_attrs": {},
+        "label": "controls:Go to Customise",
+        "region": "configurator",
+        "evidence": [
+          "Go to Customise"
+        ],
+        "semantic_kind": "",
+        "verification_method": "structural_heuristic"
+      },
+      {
+        "kind": "tabs",
+        "source": "heuristic",
+        "confidence": 0.5,
+        "count": 6,
+        "selectors": {
+          "css": "[role='tab'], [class*='tab-'], [class*='-tab']"
+        },
+        "sample_attrs": {},
+        "label": "tabs",
+        "region": "configurator",
+        "evidence": [
+          "tabs"
+        ],
+        "semantic_kind": "",
+        "verification_method": "structural_heuristic"
+      }
+    ],
+    "component_count": 23
+  },
+  "capability_plan": {
+    "steps": [
+      {
+        "kind": "dom_baseline",
+        "plugin": "dom_baseline",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "dom_baseline",
+          "source": "pattern",
+          "confidence": 1.0,
+          "count": 1,
+          "selectors": {},
+          "sample_attrs": {},
+          "label": "DOM_BASELINE",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "always_on"
+        }
+      },
+      {
+        "kind": "variants",
+        "plugin": "variants",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "variants",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "expand_btn": "button.variant__expand-icon",
+            "change_btn_xpath": "//button[contains(text(),'Change Variant')]",
+            "variant_card": ".variant",
+            "chip": ".chip",
+            "chip_active": ".chip--success",
+            "confirm_xpath": "//button[contains(text(),'Confirm Variant')]",
+            "customise_xpath": "//*[text()='Customise']",
+            "explore_xpath": "//span[normalize-space()='Explore']"
+          },
+          "sample_attrs": {},
+          "label": "VARIANT",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "colors",
+        "plugin": "colors",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "colors",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "expand_arrow": ".color__selector .arrow-icon",
+            "collapse_btn": "button.down-arrow-btn",
+            "color_radio": "label.color-radio",
+            "color_input": "input[name='carColor']",
+            "selected_name": ".selected-color-name",
+            "name_attrs": [
+              "data-color",
+              "value",
+              "aria-label",
+              "title",
+              "id"
+            ]
+          },
+          "sample_attrs": {},
+          "label": "COLOR",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "environment",
+        "plugin": "environment",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "environment",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "panel_btn": "button.interaction__picture-btn",
+            "card_css": "div.card[data-card='{env}']",
+            "active_class": "active",
+            "loading_screen": ".loading-screen",
+            "environments": [
+              "day",
+              "night",
+              "studio"
+            ]
+          },
+          "sample_attrs": {},
+          "label": "ENVIRONMENT",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "doors",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "doors",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__doors-btn",
+              "button.interaction__door-btn",
+              "button[class*='doors']",
+              "button[class*='door']",
+              "[data-interaction='doors']",
+              "[data-action='toggle-doors']",
+              ".doors-toggle",
+              ".door-toggle"
+            ],
+            "matched": "button.interaction__doors-btn",
+            "off_tooltip": "Open Door",
+            "on_tooltip": "Close Door",
+            "hotspot_mode": false,
+            "module_name": "DOORS"
+          },
+          "sample_attrs": {},
+          "label": "DOORS",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "windows",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "windows",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__windows-btn",
+              "button.interaction__window-btn",
+              "button[class*='windows']",
+              "button[class*='window']",
+              "[data-interaction='windows']",
+              "[data-action='toggle-windows']",
+              ".windows-toggle",
+              ".window-toggle"
+            ],
+            "matched": "button.interaction__window-btn",
+            "off_tooltip": "Open Window",
+            "on_tooltip": "Close Window",
+            "hotspot_mode": false,
+            "module_name": "WINDOWS"
+          },
+          "sample_attrs": {},
+          "label": "WINDOWS",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "orvm",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "orvm",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__orvms-btn",
+              "button.interaction__orvm-btn",
+              "button[class*='orvm']",
+              "button[class*='mirror']",
+              "[data-interaction='orvms']",
+              "[data-action='toggle-orvms']",
+              ".orvm-toggle"
+            ],
+            "matched": "button.interaction__orvms-btn",
+            "off_tooltip": "Close Orvm",
+            "on_tooltip": "Open Orvm",
+            "hotspot_mode": false,
+            "module_name": "ORVM"
+          },
+          "sample_attrs": {},
+          "label": "ORVM",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "lights",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "lights",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__lights-btn"
+            ],
+            "matched": "button.interaction__lights-btn",
+            "off_tooltip": "Turn On Lights",
+            "on_tooltip": "Turn Off Lights",
+            "hotspot_mode": false,
+            "module_name": "LIGHTS"
+          },
+          "sample_attrs": {},
+          "label": "LIGHTS",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "wheels",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "wheels",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__wheels-btn"
+            ],
+            "matched": "button.interaction__wheels-btn",
+            "off_tooltip": "Turn Wheel",
+            "on_tooltip": "Align Wheel",
+            "hotspot_mode": false,
+            "module_name": "WHEELS"
+          },
+          "sample_attrs": {},
+          "label": "WHEELS",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "toggle_generic",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "toggle_generic",
+          "source": "heuristic",
+          "confidence": 0.6,
+          "count": 1,
+          "selectors": {
+            "css": "button[tooltip-target='Home view']",
+            "tooltip": "Home view",
+            "signal": "tooltip-target"
+          },
+          "sample_attrs": {},
+          "label": "toggle:Home view",
+          "region": "configurator",
+          "evidence": [
+            "Home view"
+          ],
+          "semantic_kind": "views",
+          "verification_method": "tooltip_evidence"
+        }
+      },
+      {
+        "kind": "toggle_generic",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "toggle_generic",
+          "source": "heuristic",
+          "confidence": 0.6,
+          "count": 1,
+          "selectors": {
+            "css": "button[tooltip-target='Change environment']",
+            "tooltip": "Change environment",
+            "signal": "tooltip-target"
+          },
+          "sample_attrs": {},
+          "label": "toggle:Change environment",
+          "region": "configurator",
+          "evidence": [
+            "Change environment"
+          ],
+          "semantic_kind": "environment",
+          "verification_method": "tooltip_evidence"
+        }
+      },
+      {
+        "kind": "toggle_generic",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "toggle_generic",
+          "source": "heuristic",
+          "confidence": 0.6,
+          "count": 1,
+          "selectors": {
+            "css": "button[tooltip-target='Screenshot']",
+            "tooltip": "Screenshot",
+            "signal": "tooltip-target"
+          },
+          "sample_attrs": {},
+          "label": "toggle:Screenshot",
+          "region": "configurator",
+          "evidence": [
+            "Screenshot"
+          ],
+          "semantic_kind": "",
+          "verification_method": "tooltip_evidence"
+        }
+      },
+      {
+        "kind": "toggle_generic",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "toggle_generic",
+          "source": "heuristic",
+          "confidence": 0.6,
+          "count": 1,
+          "selectors": {
+            "css": "button[tooltip-target='Help: How to Use Configurator']",
+            "tooltip": "Help: How to Use Configurator",
+            "signal": "tooltip-target"
+          },
+          "sample_attrs": {},
+          "label": "toggle:Help: How to Use Configurator",
+          "region": "configurator",
+          "evidence": [
+            "Help: How to Use Configurator"
+          ],
+          "semantic_kind": "",
+          "verification_method": "tooltip_evidence"
+        }
+      },
+      {
+        "kind": "accessories",
+        "plugin": "accessories",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "accessories",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 2,
+          "selectors": {
+            "expand_btn": "button.accessories__expand-icon",
+            "item": ".accessory-item",
+            "heading": ".accessory-heading",
+            "price": ".accessory-price",
+            "add_btn": "button.accessory-action",
+            "count_minus": "button.count-action",
+            "load_more": "button.load-more-button",
+            "entry_xpath": "//*[text()='Customise']"
+          },
+          "sample_attrs": {},
+          "label": "ACCESSORIES",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "interior",
+        "plugin": "interior",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "interior",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "tab": "button.interaction__int-btn",
+            "seat_switch": ".switch-btn"
+          },
+          "sample_attrs": {},
+          "label": "INTERIOR",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "interactive_cluster",
+        "plugin": "generic_component",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "interactive_cluster",
+          "source": "heuristic",
+          "confidence": 0.4,
+          "count": 1,
+          "selectors": {
+            "css": "button[class=\"interaction__ext-btn active\"]"
+          },
+          "sample_attrs": {},
+          "label": "controls:Exterior",
+          "region": "configurator",
+          "evidence": [
+            "Exterior"
+          ],
+          "semantic_kind": "exterior",
+          "verification_method": "structural_heuristic"
+        }
+      },
+      {
+        "kind": "interactive_cluster",
+        "plugin": "generic_component",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "interactive_cluster",
+          "source": "heuristic",
+          "confidence": 0.4,
+          "count": 1,
+          "selectors": {
+            "css": "button[class=\"interaction__int-btn\"]"
+          },
+          "sample_attrs": {},
+          "label": "controls:Interior",
+          "region": "configurator",
+          "evidence": [
+            "Interior"
+          ],
+          "semantic_kind": "interior",
+          "verification_method": "structural_heuristic"
+        }
+      },
+      {
+        "kind": "interactive_cluster",
+        "plugin": "generic_component",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "interactive_cluster",
+          "source": "heuristic",
+          "confidence": 0.4,
+          "count": 1,
+          "selectors": {
+            "css": "span[class=\"tc-link\"]"
+          },
+          "sample_attrs": {},
+          "label": "controls:T&C",
+          "region": "configurator",
+          "evidence": [
+            "T&C"
+          ],
+          "semantic_kind": "",
+          "verification_method": "structural_heuristic"
+        }
+      },
+      {
+        "kind": "interactive_cluster",
+        "plugin": "generic_component",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "interactive_cluster",
+          "source": "heuristic",
+          "confidence": 0.4,
+          "count": 1,
+          "selectors": {
+            "css": "div[class=\"next-tab-btn\"]"
+          },
+          "sample_attrs": {},
+          "label": "controls:Go to Customise",
+          "region": "configurator",
+          "evidence": [
+            "Go to Customise"
+          ],
+          "semantic_kind": "",
+          "verification_method": "structural_heuristic"
+        }
+      },
+      {
+        "kind": "tabs",
+        "plugin": "generic_component",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "tabs",
+          "source": "heuristic",
+          "confidence": 0.5,
+          "count": 6,
+          "selectors": {
+            "css": "[role='tab'], [class*='tab-'], [class*='-tab']"
+          },
+          "sample_attrs": {},
+          "label": "tabs",
+          "region": "configurator",
+          "evidence": [
+            "tabs"
+          ],
+          "semantic_kind": "",
+          "verification_method": "structural_heuristic"
+        }
+      },
+      {
+        "kind": "hotspots",
+        "plugin": "toggles",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "hotspots",
+          "source": "pattern",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {
+            "selectors": [
+              "button.interaction__hotspot-btn"
+            ],
+            "matched": "button.interaction__hotspot-btn",
+            "off_tooltip": "Hotspot ON/OFF",
+            "on_tooltip": "Hotspot ON/OFF",
+            "hotspot_mode": true,
+            "module_name": "HOTSPOT"
+          },
+          "sample_attrs": {},
+          "label": "HOTSPOT",
+          "region": "configurator",
+          "evidence": [],
+          "semantic_kind": "",
+          "verification_method": "pattern_dom_match"
+        }
+      },
+      {
+        "kind": "runtime_api",
+        "plugin": "runtime_api",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "runtime_api",
+          "source": "runtime",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {},
+          "sample_attrs": {},
+          "label": "RUNTIME_API",
+          "region": "configurator",
+          "evidence": [
+            "global:ONE3D"
+          ],
+          "semantic_kind": "",
+          "verification_method": "api_inventory"
+        }
+      },
+      {
+        "kind": "webgl_runtime",
+        "plugin": "webgl_runtime",
+        "frequency": "per_variant",
+        "component": {
+          "kind": "webgl_runtime",
+          "source": "runtime",
+          "confidence": 0.9,
+          "count": 1,
+          "selectors": {},
+          "sample_attrs": {},
+          "label": "WEBGL_RUNTIME",
+          "region": "configurator",
+          "evidence": [
+            "engine:threejs",
+            "context:webgl2"
+          ],
+          "semantic_kind": "",
+          "verification_method": "webgl_context_probe"
+        }
+      }
+    ],
+    "new_components": [],
+    "recommendations": [],
+    "estimated_checks_per_variant": 67,
+    "estimated_seconds_per_variant": 170.5,
+    "capability_matrix": [
+      {
+        "capability": "dom_baseline",
+        "verification_method": "always_on",
+        "confidence": 1.0,
+        "required_plugin": "dom_baseline",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "variants",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "variants",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "scalar_equals",
+            "granularity": "per_action",
+            "functional_outcome": "Configuration reflects the selected variant's identity",
+            "target_predicate": "equals(selected_variant_identity)",
+            "evidence_requirements": [
+              "runtime_state",
+              "structural_dom",
+              "render_presence"
+            ],
+            "allowed_variations": [
+              "on a site with no runtime identity getter, this outcome is confirmed by corroborating evidence of a distinct configuration rather than an exact identity match \u2014 a materially weaker, still-honest confirmation, never fabricated as an exact match"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "n_way_distinctness",
+            "granularity": "aggregate",
+            "functional_outcome": "Every discovered variant produces a mutually distinguishable configuration",
+            "target_predicate": "all_pairs_distinguishable",
+            "evidence_requirements": [
+              "runtime_state",
+              "structural_dom",
+              "render_presence"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "two or more distinct variants produced indistinguishable evidence across every available channel"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "colors",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "colors",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "scalar_equals",
+            "granularity": "per_action",
+            "functional_outcome": "Vehicle color equals the selected color",
+            "target_predicate": "equals(selected_value)",
+            "evidence_requirements": [
+              "runtime_state",
+              "render_presence",
+              "structural_dom"
+            ],
+            "allowed_variations": [
+              "a brief transition/fade before the color settles"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "n_way_distinctness",
+            "granularity": "aggregate",
+            "functional_outcome": "Every discovered color option produces a state distinguishable from every other",
+            "target_predicate": "all_pairs_distinguishable",
+            "evidence_requirements": [
+              "render_presence",
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [
+              "an option with no observable visual footprint at all (e.g. an administrative/no-op entry) is out of scope for this check, not a failure"
+            ],
+            "failure_conditions": [
+              "two or more distinct color selections produced indistinguishable evidence across every available channel"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "environment",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "environment",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "scalar_equals",
+            "granularity": "per_action",
+            "functional_outcome": "Environment/background equals the selected value",
+            "target_predicate": "equals(selected_value)",
+            "evidence_requirements": [
+              "runtime_state",
+              "render_presence",
+              "structural_dom"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "n_way_distinctness",
+            "granularity": "aggregate",
+            "functional_outcome": "Every discovered environment option produces a state distinguishable from every other",
+            "target_predicate": "all_pairs_distinguishable",
+            "evidence_requirements": [
+              "render_presence",
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "two or more distinct environment selections produced indistinguishable evidence across every available channel"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "doors",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Door state becomes open",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Door state becomes closed",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "windows",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Window state becomes open",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Window state becomes closed",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "orvm",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Mirror state becomes folded",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [
+              "the paired runtime-API getter for this capability is empirically unreliable on known vendor engines \u2014 it must never be trusted alone; a mismatch requires corroboration from a second evidence category before it counts as evidence of anything"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Mirror state becomes unfolded",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [
+              "same known-unreliable-getter caveat as the fold action"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "lights",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Light state becomes on",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Light state becomes off",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "wheels",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Wheel control state becomes on",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [
+              "the paired runtime-API getter for this capability is empirically unreliable on known vendor engines \u2014 it must never be trusted alone; a mismatch requires corroboration from a second evidence category before it counts as evidence of anything"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Wheel control state becomes off",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [
+              "same known-unreliable-getter caveat as the on action"
+            ],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "toggle_generic",
+        "verification_method": "tooltip_evidence",
+        "confidence": 0.6,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "toggle_generic",
+        "verification_method": "tooltip_evidence",
+        "confidence": 0.6,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "toggle_generic",
+        "verification_method": "tooltip_evidence",
+        "confidence": 0.6,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "toggle_generic",
+        "verification_method": "tooltip_evidence",
+        "confidence": 0.6,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "accessories",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "accessories",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "collection_membership",
+            "granularity": "per_action",
+            "functional_outcome": "The selected accessory becomes part of the configured vehicle",
+            "target_predicate": "contains(selected_item)",
+            "evidence_requirements": [
+              "collection_state",
+              "structural_dom"
+            ],
+            "allowed_variations": [
+              "adding one accessory may trigger a conflict rule that removes a different, incompatible accessory \u2014 a reported side effect, not a failure of this outcome"
+            ],
+            "failure_conditions": [
+              "action reported success but the collection state does not gain the selected item"
+            ]
+          },
+          {
+            "shape": "collection_membership",
+            "granularity": "per_action",
+            "functional_outcome": "The selected accessory is no longer part of the configured vehicle",
+            "target_predicate": "not_contains(selected_item)",
+            "evidence_requirements": [
+              "collection_state",
+              "structural_dom"
+            ],
+            "allowed_variations": [
+              "removal may restore a factory-default item as a side effect \u2014 an appearance, not a failure, unless the restored item is itself a catalog item the UI denies adding"
+            ],
+            "failure_conditions": [
+              "action reported success but the collection state still contains the selected item"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "interior",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "interior",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "scalar_equals",
+            "granularity": "per_action",
+            "functional_outcome": "Interior view equals the selected seat position",
+            "target_predicate": "equals(selected_value)",
+            "evidence_requirements": [
+              "runtime_state",
+              "render_presence",
+              "structural_dom"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "n_way_distinctness",
+            "granularity": "aggregate",
+            "functional_outcome": "Front and rear seat views produce mutually distinguishable states",
+            "target_predicate": "all_pairs_distinguishable",
+            "evidence_requirements": [
+              "render_presence",
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "the seat-position options produced indistinguishable evidence across every available channel"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "interactive_cluster",
+        "verification_method": "structural_heuristic",
+        "confidence": 0.4,
+        "required_plugin": "generic_component",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "interactive_cluster",
+        "verification_method": "structural_heuristic",
+        "confidence": 0.4,
+        "required_plugin": "generic_component",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "interactive_cluster",
+        "verification_method": "structural_heuristic",
+        "confidence": 0.4,
+        "required_plugin": "generic_component",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "interactive_cluster",
+        "verification_method": "structural_heuristic",
+        "confidence": 0.4,
+        "required_plugin": "generic_component",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "tabs",
+        "verification_method": "structural_heuristic",
+        "confidence": 0.5,
+        "required_plugin": "generic_component",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "hotspots",
+        "verification_method": "pattern_dom_match",
+        "confidence": 0.9,
+        "required_plugin": "toggles",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": [
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Hotspot mode becomes active",
+            "target_predicate": "becomes(true)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          },
+          {
+            "shape": "boolean_flag",
+            "granularity": "per_action",
+            "functional_outcome": "Hotspot mode becomes inactive",
+            "target_predicate": "becomes(false)",
+            "evidence_requirements": [
+              "structural_dom",
+              "runtime_state"
+            ],
+            "allowed_variations": [],
+            "failure_conditions": [
+              "action reported success but no required evidence category shows any change"
+            ]
+          }
+        ]
+      },
+      {
+        "capability": "runtime_api",
+        "verification_method": "api_inventory",
+        "confidence": 0.9,
+        "required_plugin": "runtime_api",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      },
+      {
+        "capability": "webgl_runtime",
+        "verification_method": "webgl_context_probe",
+        "confidence": 0.9,
+        "required_plugin": "webgl_runtime",
+        "supported": true,
+        "frequency": "per_variant",
+        "reason": "",
+        "expected_outcomes": []
+      }
+    ],
+    "plugin_compatibility": [
+      {
+        "plugin": "dom_baseline",
+        "kinds": [
+          "dom_baseline"
+        ],
+        "priority": 0,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "dom_baseline"
+        ]
+      },
+      {
+        "plugin": "variants",
+        "kinds": [
+          "variants"
+        ],
+        "priority": 10,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "variants"
+        ]
+      },
+      {
+        "plugin": "colors",
+        "kinds": [
+          "colors"
+        ],
+        "priority": 20,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "colors"
+        ]
+      },
+      {
+        "plugin": "views",
+        "kinds": [
+          "views"
+        ],
+        "priority": 30,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": []
+      },
+      {
+        "plugin": "environment",
+        "kinds": [
+          "environment"
+        ],
+        "priority": 25,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "environment"
+        ]
+      },
+      {
+        "plugin": "toggles",
+        "kinds": [
+          "doors",
+          "hotspots",
+          "lights",
+          "orvm",
+          "toggle_generic",
+          "wheels",
+          "windows"
+        ],
+        "priority": 40,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "doors",
+          "hotspots",
+          "lights",
+          "orvm",
+          "toggle_generic",
+          "wheels",
+          "windows"
+        ]
+      },
+      {
+        "plugin": "interior",
+        "kinds": [
+          "interior"
+        ],
+        "priority": 60,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "interior"
+        ]
+      },
+      {
+        "plugin": "accessories",
+        "kinds": [
+          "accessories"
+        ],
+        "priority": 50,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "accessories"
+        ]
+      },
+      {
+        "plugin": "one3d_api",
+        "kinds": [
+          "one3d_api"
+        ],
+        "priority": 90,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": []
+      },
+      {
+        "plugin": "runtime_api",
+        "kinds": [
+          "runtime_api"
+        ],
+        "priority": 90,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "runtime_api"
+        ]
+      },
+      {
+        "plugin": "compare",
+        "kinds": [
+          "compare"
+        ],
+        "priority": 95,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [
+          {
+            "kind": "variants",
+            "min_confidence": 0.0
+          }
+        ],
+        "matched_kinds": []
+      },
+      {
+        "plugin": "generic_component",
+        "kinds": [
+          "carousels",
+          "dropdowns",
+          "feature_cluster",
+          "galleries",
+          "interactive_cluster",
+          "modals",
+          "radio_group",
+          "sliders",
+          "tabs",
+          "videos"
+        ],
+        "priority": 80,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "interactive_cluster",
+          "tabs"
+        ]
+      },
+      {
+        "plugin": "generic_capability",
+        "kinds": [
+          "colors_generic",
+          "environment_generic",
+          "galleries_generic",
+          "interior_generic",
+          "tabs_generic",
+          "views_generic"
+        ],
+        "priority": 45,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": []
+      },
+      {
+        "plugin": "slider_capability",
+        "kinds": [
+          "sliders_generic"
+        ],
+        "priority": 45,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": []
+      },
+      {
+        "plugin": "webgl_runtime",
+        "kinds": [
+          "webgl_runtime"
+        ],
+        "priority": 92,
+        "frequency": "per_variant",
+        "min_confidence": 0.0,
+        "requires": [],
+        "matched_kinds": [
+          "webgl_runtime"
+        ]
+      }
+    ]
+  },
+  "newly_detected_components": [],
+  "self_evaluation": {
+    "execution": {
+      "variants_executed": 1,
+      "modules_run": 17,
+      "modules_passed": 4,
+      "modules_failed": 2,
+      "modules_skipped": 11,
+      "modules_warned": 0,
+      "inconclusive_checks": 0
+    },
+    "discovery": {
+      "components_discovered": 23,
+      "by_source": {
+        "pattern": 12,
+        "runtime": 2,
+        "heuristic": 9
+      },
+      "kinds": [
+        "accessories",
+        "colors",
+        "dom_baseline",
+        "doors",
+        "environment",
+        "hotspots",
+        "interactive_cluster",
+        "interior",
+        "lights",
+        "orvm",
+        "runtime_api",
+        "tabs",
+        "toggle_generic",
+        "variants",
+        "webgl_runtime",
+        "wheels",
+        "windows"
+      ],
+      "avg_confidence": 0.75,
+      "low_confidence_components": [
+        {
+          "kind": "interactive_cluster",
+          "label": "controls:Exterior",
+          "confidence": 0.4
+        },
+        {
+          "kind": "interactive_cluster",
+          "label": "controls:Interior",
+          "confidence": 0.4
+        },
+        {
+          "kind": "interactive_cluster",
+          "label": "controls:T&C",
+          "confidence": 0.4
+        },
+        {
+          "kind": "interactive_cluster",
+          "label": "controls:Go to Customise",
+          "confidence": 0.4
+        },
+        {
+          "kind": "tabs",
+          "label": "tabs",
+          "confidence": 0.5
+        }
+      ]
+    },
+    "variants": {
+      "discovered": 3,
+      "sources": [
+        "msil_nexa"
+      ],
+      "implicit_run": false
+    },
+    "phases": [
+      {
+        "name": "stabilize",
+        "status": "ok",
+        "duration_s": 3.17,
+        "summary": "page reached stable state",
+        "error": ""
+      },
+      {
+        "name": "website_fingerprinting",
+        "status": "ok",
+        "duration_s": 0.066,
+        "summary": "frameworks=['unknown'] shadow_dom_hosts=0 canvases=1 (webgl=1)",
+        "error": ""
+      },
+      {
+        "name": "region_segmentation",
+        "status": "ok",
+        "duration_s": 0.087,
+        "summary": "2 landmark + 0 structural chrome; configurator region: div#one3d",
+        "error": ""
+      },
+      {
+        "name": "runtime_api_detection",
+        "status": "ok",
+        "duration_s": 0.348,
+        "summary": "window.ONE3D (vocabulary score=73)",
+        "error": ""
+      },
+      {
+        "name": "semantic_discovery",
+        "status": "ok",
+        "duration_s": 0.167,
+        "summary": "23 component(s) discovered",
+        "error": ""
+      },
+      {
+        "name": "variant_discovery",
+        "status": "ok",
+        "duration_s": 3.039,
+        "summary": "3 variant(s)",
+        "error": ""
+      },
+      {
+        "name": "component_enrichment",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "nothing to enrich",
+        "error": ""
+      },
+      {
+        "name": "learning_persistence",
+        "status": "ok",
+        "duration_s": 0.0,
+        "summary": "learning mode disabled",
+        "error": ""
+      },
+      {
+        "name": "capability_planning",
+        "status": "ok",
+        "duration_s": 0.001,
+        "summary": "23 step(s), 0 unsupported, 0 unmatched",
+        "error": ""
+      }
+    ],
+    "quality": {
+      "false_positive_candidates": [],
+      "false_negative_candidates_inconclusive": 0
+    },
+    "capability": {
+      "capabilities_total": 23,
+      "supported": 23,
+      "unsupported": [],
+      "plugin_coverage": 1.0,
+      "supported_but_never_executed": []
+    },
+    "coverage": {
+      "total_interactive_components": 22,
+      "unknown_components": 4,
+      "untested_components": 0,
+      "unsupported_components": 0,
+      "discovery_coverage": 0.82,
+      "verification_coverage": 0.59,
+      "execution_coverage": 1.0,
+      "interaction_coverage": 0.23,
+      "plugin_coverage": 1.0,
+      "confidence_score": 0.75
+    },
+    "recommendations": []
+  },
+  "functional_outcome": {
+    "version": "0.1",
+    "engines_active": [
+      "regression_intelligence"
+    ],
+    "generated_at": "2026-08-04T12:24:14.834354",
+    "regression_intelligence": {
+      "engine": "regression_intelligence",
+      "evaluable": true,
+      "run_id": "20260804T122414834363",
+      "capabilities_tracked": 17,
+      "outcomes_recorded": 17,
+      "regressions_found": 1,
+      "regressions": [
+        {
+          "capability_kind": "lights",
+          "variant": "Alpha",
+          "selected_value": "",
+          "prior_run_id": "20260804T114704484687",
+          "prior_status": "PASS",
+          "current_status": "SKIP",
+          "confidence_result": {
+            "verdict": "not_evaluable",
+            "confidence": 0.5,
+            "evidence": [
+              {
+                "source": "capability_disappeared",
+                "weight": 0.5,
+                "supports_defect": true,
+                "detail": "was PASS (run 20260804T114704484687), now SKIP \u2014 capability may have become undiscoverable or unsupported"
+              }
+            ],
+            "sources": [
+              "capability_disappeared"
+            ],
+            "reasoning": "weak defect evidence only: ['capability_disappeared'] (weight 0.50 < 0.60)"
+          }
+        },
+        {
+          "capability_kind": "toggle_generic",
+          "variant": "Alpha",
+          "selected_value": "",
+          "prior_run_id": "20260804T114704484687",
+          "prior_status": "PASS",
+          "current_status": "SKIP",
+          "confidence_result": {
+            "verdict": "not_evaluable",
+            "confidence": 0.5,
+            "evidence": [
+              {
+                "source": "capability_disappeared",
+                "weight": 0.5,
+                "supports_defect": true,
+                "detail": "was PASS (run 20260804T114704484687), now SKIP \u2014 capability may have become undiscoverable or unsupported"
+              }
+            ],
+            "sources": [
+              "capability_disappeared"
+            ],
+            "reasoning": "weak defect evidence only: ['capability_disappeared'] (weight 0.50 < 0.60)"
+          }
+        },
+        {
+          "capability_kind": "runtime_api",
+          "variant": "Alpha",
+          "selected_value": "",
+          "prior_run_id": "20260803T132552222255",
+          "prior_status": "PASS",
+          "current_status": "FAIL",
+          "confidence_result": {
+            "verdict": "defect_confirmed",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "source": "status_regression",
+                "weight": 1.0,
+                "supports_defect": true,
+                "detail": "was PASS (run 20260803T132552222255), now FAIL"
+              }
+            ],
+            "sources": [
+              "status_regression"
+            ],
+            "reasoning": "independent defect evidence from ['status_regression'] (weight 1.00 >= 0.60)"
+          }
+        }
+      ]
+    }
+  },
+  "ai_assessment": {
+    "generated_at": "2026-08-04T12:24:14.875832",
+    "detectors_run": [
+      "detect_confirmed_regressions",
+      "detect_dom_webgl_contradiction",
+      "detect_variant_status_outlier",
+      "detect_silent_evidence_gap"
+    ],
+    "detectors_failed": [],
+    "finding_count": 2,
+    "severity_counts": {
+      "info": 0,
+      "notice": 1,
+      "warning": 0,
+      "critical": 1
+    },
+    "findings": [
+      {
+        "detector": "detect_confirmed_regressions",
+        "severity": "critical",
+        "confidence": 1.0,
+        "summary": "'runtime_api' regressed for variant 'Alpha' (confirmed against its own prior run)",
+        "reasoning": "functional_outcome.regression_intelligence compared this run's 'runtime_api' outcome for variant 'Alpha' against its own most recent prior recording and confirmed a regression: independent defect evidence from ['status_regression'] (weight 1.00 >= 0.60).",
+        "variant": "Alpha",
+        "module_kind": "runtime_api",
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence"
+        ]
+      },
+      {
+        "detector": "detect_silent_evidence_gap",
+        "severity": "notice",
+        "confidence": 0.5,
+        "summary": "'webgl_runtime' evidence was unavailable across all 1 variant(s) it was attempted on",
+        "reasoning": "'webgl_runtime' was discovered/attempted on 1 variant(s) this run, and every one resulted in SKIP. Verification for those variants relied on the remaining evidence sources alone for this capability.",
+        "variant": "",
+        "module_kind": "webgl_runtime",
+        "evidence_refs": [
+          "variants[].modules.webgl_runtime"
+        ]
+      }
+    ]
+  },
+  "root_cause_analysis": {
+    "generated_at": "2026-08-04T12:24:14.884655",
+    "correlators_run": [
+      "correlate_site_behavioral_regression",
+      "correlate_rendering_state_desync",
+      "correlate_runtime_api_instability",
+      "correlate_coverage_gap"
+    ],
+    "correlators_failed": [],
+    "finding_count": 43,
+    "unclassified_count": 1,
+    "unclassified_effects": [
+      "variant=Alpha module=doors check="
+    ],
+    "findings": [
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAccData",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAccessoriesAttachedToCam",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAccessoriesIDAttachedToCam",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAccessoryGroups",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAllAccessories",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getAllActiveAccessories",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getBackgroundGroundColor",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getBackgroundSkyColor",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraData",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraFOV",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraList",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraLookAt",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraPosition",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraRotation",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCameraSphericalRotation",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getColorData",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getColorList",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCurrentCameraData",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getCurrentVariant",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getDevice",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getFTFFXList",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getGPUMemory",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getGSAP",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getHpCanvasPosition",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getModelAnimations",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getPoolMaterialConfig",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getPoolTextures",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getRatio",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getRenderer",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getRendererInfo",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getVariantData",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=getVariantList",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=hasOwnProperty",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=isLightsOn",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=isPrototypeOf",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=ChangeEnv(day)",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=ChangeEnv(night)",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "variant=Alpha module=runtime_api check=ChangeEnv(studio)",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "functional_outcome.regression_intelligence.regressions[0]",
+        "category": "coverage_gap",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_coverage_gap"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[0]"
+        ],
+        "reasoning": [
+          "FOVE could not evaluate this capability (insufficient evidence)."
+        ]
+      },
+      {
+        "effect_ref": "functional_outcome.regression_intelligence.regressions[1]",
+        "category": "coverage_gap",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_coverage_gap"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[1]"
+        ],
+        "reasoning": [
+          "FOVE could not evaluate this capability (insufficient evidence)."
+        ]
+      },
+      {
+        "effect_ref": "functional_outcome.regression_intelligence.regressions[2]",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "ai_assessment.findings[0]",
+        "category": "site_behavioral_regression",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_site_behavioral_regression"
+        ],
+        "evidence_refs": [
+          "functional_outcome.regression_intelligence.regressions[2]"
+        ],
+        "reasoning": [
+          "FOVE confirmed a regression for 'runtime_api' on variant 'Alpha' against its own prior recording (confidence=1.00)."
+        ]
+      },
+      {
+        "effect_ref": "ai_assessment.findings[1]",
+        "category": "coverage_gap",
+        "confidence_tier": "plausible",
+        "contributing_correlators": [
+          "correlate_coverage_gap"
+        ],
+        "evidence_refs": [
+          "ai_assessment.findings[1]"
+        ],
+        "reasoning": [
+          "'webgl_runtime' evidence was unavailable across all 1 variant(s) it was attempted on"
+        ]
+      }
+    ]
+  },
+  "unknown_components": [
+    {
+      "kind": "interactive_cluster",
+      "label": "controls:Exterior",
+      "confidence": 0.4,
+      "count": 1,
+      "region": "configurator",
+      "evidence": [
+        "Exterior"
+      ],
+      "dom_location": {
+        "source": "css_selector",
+        "css": "button[class=\"interaction__ext-btn active\"]"
+      },
+      "screenshot_reference": null,
+      "reason_unresolved": "Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) \u2014 no pattern-library selector and no semantic vocabulary term resolved it to a named capability. Best-effort semantic guess: 'exterior'.",
+      "recommendation": "If this control repeats across sites/runs, consider adding a dedicated pattern or vocabulary entry for kind 'exterior'. It is still existence-validated in the meantime (no action needed for correctness, only for richer coverage)."
+    },
+    {
+      "kind": "interactive_cluster",
+      "label": "controls:Interior",
+      "confidence": 0.4,
+      "count": 1,
+      "region": "configurator",
+      "evidence": [
+        "Interior"
+      ],
+      "dom_location": {
+        "source": "css_selector",
+        "css": "button[class=\"interaction__int-btn\"]"
+      },
+      "screenshot_reference": null,
+      "reason_unresolved": "Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) \u2014 no pattern-library selector and no semantic vocabulary term resolved it to a named capability. Best-effort semantic guess: 'interior'.",
+      "recommendation": "If this control repeats across sites/runs, consider adding a dedicated pattern or vocabulary entry for kind 'interior'. It is still existence-validated in the meantime (no action needed for correctness, only for richer coverage)."
+    },
+    {
+      "kind": "interactive_cluster",
+      "label": "controls:T&C",
+      "confidence": 0.4,
+      "count": 1,
+      "region": "configurator",
+      "evidence": [
+        "T&C"
+      ],
+      "dom_location": {
+        "source": "css_selector",
+        "css": "span[class=\"tc-link\"]"
+      },
+      "screenshot_reference": null,
+      "reason_unresolved": "Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) \u2014 no pattern-library selector and no semantic vocabulary term resolved it to a named capability.",
+      "recommendation": "No semantic guess was inferred from its label/evidence \u2014 review discovery.feature_vocabulary's vocabulary list for a gap before adding a dedicated pattern. Still existence-validated in the meantime."
+    },
+    {
+      "kind": "interactive_cluster",
+      "label": "controls:Go to Customise",
+      "confidence": 0.4,
+      "count": 1,
+      "region": "configurator",
+      "evidence": [
+        "Go to Customise"
+      ],
+      "dom_location": {
+        "source": "css_selector",
+        "css": "div[class=\"next-tab-btn\"]"
+      },
+      "screenshot_reference": null,
+      "reason_unresolved": "Matched only the generic structural census (tag+class census in discovery/dom_scanner.py) \u2014 no pattern-library selector and no semantic vocabulary term resolved it to a named capability.",
+      "recommendation": "No semantic guess was inferred from its label/evidence \u2014 review discovery.feature_vocabulary's vocabulary list for a gap before adding a dedicated pattern. Still existence-validated in the meantime."
+    }
+  ]
+}

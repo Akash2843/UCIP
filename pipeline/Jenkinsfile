@@ -1,0 +1,80 @@
+pipeline {
+    agent {
+        label 'selenium'
+    }
+
+    parameters {
+        choice(name: 'BROWSERS',  choices: ['1', '2', '4'], description: 'Parallel browser count')
+        booleanParam(name: 'HEADLESS', defaultValue: true, description: 'Run Chrome headless')
+        booleanParam(name: 'DEBUG',    defaultValue: false, description: 'Enable debug logging')
+    }
+
+    triggers {
+        cron('H 22 * * *')    // Nightly run
+    }
+
+    options {
+        timeout(time: 2, unit: 'HOURS')
+        timestamps()
+        buildDiscarder(logRotator(numToKeepStr: '30'))
+    }
+
+    environment {
+        PYTHONUNBUFFERED = '1'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Install Dependencies') {
+            steps {
+                sh 'pip install -r requirements.txt'
+            }
+        }
+
+        stage('Regression Tests') {
+            steps {
+                sh 'python -m pytest tests'
+            }
+        }
+
+        stage('Run Automation') {
+            steps {
+                script {
+                    // The old --variants flag no longer exists — discovery
+                    // finds the variant list itself.
+                    def cmd = "python launcher.py --browsers ${params.BROWSERS}"
+                    if (params.HEADLESS)  cmd += " --headless"
+                    if (params.DEBUG)     cmd += " --debug"
+                    sh cmd
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            archiveArtifacts artifacts: 'reports/*.html, reports/*.json, logs/*.log',
+                             allowEmptyArchive: true
+
+            publishHTML(target: [
+                allowMissing        : true,
+                alwaysLinkToLastBuild: true,
+                keepAll             : true,
+                reportDir           : 'reports',
+                reportFiles         : '*.html',
+                reportName          : 'UCIP Automation Report',
+            ])
+        }
+        failure {
+            echo "Automation run FAILED. Check archived artifacts for details."
+        }
+        success {
+            echo "Automation run PASSED."
+        }
+    }
+}

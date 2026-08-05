@@ -1,0 +1,160 @@
+{
+  "_comment": "UCIP \u2014 Universal Configurator Intelligence Platform (MCAP execution engine) \u2014 master configuration. No hardcoded vehicle/manufacturer catalog: paste any configurator URL in the GUI and UCIP discovers it.",
+  "url": "https://www.nexaexperience.com/configurator/jimny",
+  "browser": "chrome",
+  "headless": false,
+  "window_size": "maximize",
+  "timeout": 30,
+  "animation_wait": 2.5,
+  "retry_count": 3,
+  "parallel_browsers": 1,
+  "debug_mode": true,
+  "modules": {
+    "_comment": "Optional per-kind OVERRIDE map, not a module list: every DISCOVERED capability kind runs by default; set '<kind>': false here only to disable one for a CI run (e.g. \"compare\": false). Kind names come from discovery, never from a fixed catalog."
+  },
+  "developer_mode": false,
+  "execution": {
+    "_comment": "max_workers: hard ceiling on parallel_browsers (GUI/CLI/config) \u2014 ParallelRunner clamps and logs a warning if the requested count exceeds this. Config cleanup, 2026: previously defined here and in the GUI but never read by any runner; parallel_browsers was the only real knob. Now wired as the enforced cap.",
+    "max_workers": 4,
+    "variant_timeout": 600,
+    "debug_variant_limit": 1
+  },
+  "on_failure": {
+    "dom_snapshot": true,
+    "browser_console_dump": true,
+    "continue_on_failure": true
+  },
+  "performance_logging": {
+    "enabled": true,
+    "selenium_verbose": false,
+    "enable_log_types": [
+      "browser",
+      "performance"
+    ]
+  },
+  "logging": {
+    "level": "INFO",
+    "console": true,
+    "file": true,
+    "max_bytes": 10485760,
+    "backup_count": 5
+  },
+  "reports": {
+    "html": true,
+    "json": true,
+    "open_on_complete": false,
+    "include_system_info": true,
+    "include_js_errors": true
+  },
+  "learning_mode": {
+    "enabled": false,
+    "max_age_hours": 24.0
+  },
+  "flight_recorder": {
+    "_comment": "UCIP Flight Recorder \u2014 optional diagnostic snapshot capture (docs/FLIGHT_RECORDER_DESIGN.md). Disabled by default; costs nothing when false. Never affects pass/fail outcomes.",
+    "enabled": false,
+    "trigger": {
+      "on_fail": true,
+      "on_low_confidence": true,
+      "on_inconclusive": true,
+      "on_unknown_component": true,
+      "on_unsupported_component": true,
+      "on_discovery_anomaly": true,
+      "on_plugin_exception": true,
+      "on_runtime_api_mismatch": true,
+      "on_adapter_fallback": true,
+      "on_blueprint_mismatch": true,
+      "confidence_threshold": 0.5,
+      "capture_all_in_developer_mode": false
+    },
+    "capture": {
+      "dom": true,
+      "screenshot": true,
+      "console": true,
+      "network": true,
+      "mutation": true,
+      "element_state": true,
+      "performance": true,
+      "context": true
+    },
+    "limits": {
+      "max_snapshots_per_run": 50,
+      "max_snapshots_per_check": 3,
+      "capture_timeout_ms": 2000,
+      "max_dom_bytes": 2000000
+    },
+    "retention": {
+      "max_age_hours": 72
+    }
+  },
+  "functional_outcome": {
+    "_comment": "Functional Outcome Validation Engine (engines/functional_outcome/) \u2014 optional live oracle probing wired into TogglePlugin's dedicated-page kinds (doors/windows/orvm/lights/wheels/hotspots). 'enabled' (probing itself): observes the ON state via ToggleMixin.validate_toggle()'s additive on_active callback (2026-08-02) -- rides the real ON/OFF click cycle instead of driving a separate probe+restore click; on its own this never affects the underlying DOM validation's pass/fail outcome. 'reconciliation_enabled' is the separate, independent decision of whether a FOVE-confirmed defect or unconfirmed-but-suspicious finding is allowed to fold into the reported result as an additional FAIL/WARNING check \u2014 disabled by default, so probing can run in pure-observation mode indefinitely without ever changing a reported verdict. Enable reconciliation only after a live dual-run comparison against a real site confirms no unexpected regressions on the existing regression baseline.",
+    "enabled": true,
+    "reconciliation_enabled": false
+  },
+  "runtime_api": {
+    "_comment": "Runtime API check generation (discovery/runtime_api/test_generator.py). require_corroboration: when true, a toggle's paired state-getter flipping alone is no longer sufficient to PASS \u2014 some evidence channel OTHER than api_state (which may just be reflecting that same getter) must also show observable movement, mirroring the corroboration discipline engines/functional_outcome/oracles/runtime_api_crosscheck.py already applies. Disabled by default: preserves today's exact behavior byte-for-byte. Turning this on is expected to move some existing PASS results to SKIP/FAIL where no other channel corroborates the getter \u2014 a deliberate accuracy improvement, not a regression, but gate it with a live dual-run comparison against a real site before enabling in production.",
+    "require_corroboration": false
+  },
+  "ai_assisted_validation": {
+    "_comment": "AI Assisted Validation Integration (Phase 3, 2026-07-24; engines/ai_assisted/). When true, reports/json_reporter.py folds AIAssessor's cross-source anomaly findings into the primary JSON report as a new top-level \"ai_assessment\" section, and gui/app.py pushes the same assessment to the GUI Insights page's AI Assisted Findings section. This layer is read-only synthesis over an already-complete run's evidence \u2014 it never sets, upgrades, or downgrades any module's PASS/FAIL/WARNING/SKIP status, so enabling it cannot regress any existing pass/fail outcome. Enabled by default. Disabling restores the exact pre-integration report shape: the \"ai_assessment\" key is omitted entirely (not null), and the GUI section stays hidden. The standalone tools/ai_assisted_validate.py CLI tool is unaffected either way \u2014 it never reads this flag. Deliberately does NOT include a run-level confidence metric: the four detectors' confidence values are not on a comparable scale today (two use severity-pinned constants, not computed estimates) and there is no evidence-coverage signal to distinguish a genuinely clean run from one that simply lacked evidence to detect anything \u2014 see project memory for the full analysis. A future phase may add one after recalibrating the detectors.",
+    "enabled": true
+  },
+  "root_cause_analysis": {
+    "_comment": "Root Cause Analysis Integration (Phase 4, 2026-07-24; engines/rca/). When true, reports/json_reporter.py folds RCAAssessor's correlation findings into the primary JSON report as a new top-level \"root_cause_analysis\" section, and gui/app.py pushes the same assessment to the GUI Insights page's Root Cause Analysis section. Read-only synthesis over an already-complete run's evidence (module checks, FOVE regressions, AI-Assisted findings) \u2014 never re-probes the site, never re-judges an already-calibrated verdict, never sets/upgrades/downgrades any module's PASS/FAIL/WARNING/SKIP status, so enabling it cannot regress any existing outcome. Enabled by default. Disabling restores the exact pre-integration report shape: the \"root_cause_analysis\" key is omitted entirely (not null), and the GUI section stays hidden. Closed 8-category taxonomy; only 4 categories have a real correlator today (site_behavioral_regression, rendering_state_desync, runtime_api_instability, coverage_gap) \u2014 engine_defect/state_leakage/environmental_flake are reserved names with zero correlators, documented in engines/rca/__init__.py, and cannot appear in output yet. See docs/RCA_ARCHITECTURE_PROPOSAL.md and project memory for the full design and its adversarial-review history.",
+    "enabled": true
+  },
+  "historical_intelligence": {
+    "_comment": "Historical Intelligence (Phase 5, 2026-07-25; engines/historical_intelligence/). Independent, standalone subsystem \u2014 NOT folded into reports/json_reporter.py's payload, unlike ai_assisted_validation/root_cause_analysis above. On demand (via the GUI's Historical Intelligence page), scans every report_*.json already written to reports_dir, groups runs by normalized configurator URL (no explicit build/version field exists in the report schema today, so URL is the only available identity key), and derives new/recurring/resolved issues, a frequency table, a stability trend, and a latest-vs-previous comparison. Never inspects live Selenium evidence, never re-derives AI-Assisted/RCA findings (reads root_cause_analysis.findings as input when present, falls back to raw per-check status for the many pre-RCA reports already on disk), never sets/upgrades/downgrades any module's PASS/FAIL/WARNING/SKIP status. Enabled by default: purely read-only analysis over already-written files, so it cannot regress any existing run's outcome. Disabled replaces the page's content with a disabled notice and skips the on-demand scan; the nav entry itself stays visible (same convention as every other page in the shell \u2014 no page is conditionally removed from navigation).",
+    "enabled": true
+  },
+  "baseline_comparison": {
+    "_comment": "Baseline Data Comparison (engines/baseline_comparison/) \u2014 optional post-processing engine, folded into reports/json_reporter.py's/html_reporter.py's payload as a new top-level \"baseline_comparison\" section exactly like ai_assisted_validation/root_cause_analysis, when enabled. Consumes only this run's already-discovered WebsiteBlueprint \u2014 never re-runs discovery, never touches MSIL/NEXA execution flow, validators, plugins, or AI layers, never sets/upgrades/downgrades any module's PASS/FAIL/WARNING/SKIP status. mode=\"create\" snapshots the current run's blueprint as the saved baseline for its configurator identity (overwritten on every subsequent create); mode=\"compare\" loads that saved baseline and diffs it against the current run's blueprint at entity level (each variant/component individually added, removed, or -- present on both sides with a changed property -- modified, with the literal previous/current value; plus kinds/runtime API/structural summary signals), reporting \"no_baseline\" rather than fabricating a diff when nothing has been saved yet for that identity. DISABLED BY DEFAULT: this is an explicit, user-chosen two-step workflow (create a baseline on one run, compare against it on a later run), not passive read-only synthesis like ai_assisted/root_cause_analysis \u2014 leaving it off preserves today's exact report shape byte-for-byte, and mode=\"create\" has a real side effect (writing a file under baselines_dir) that should never happen silently on every run. Disabling restores the exact pre-integration report shape: the \"baseline_comparison\" key is omitted entirely (not null).",
+    "enabled": false,
+    "mode": "compare",
+    "ignored_fields": [
+      "timestamp",
+      "sessionId",
+      "requestId",
+      "csrfToken",
+      "nonce",
+      "trackingId"
+    ],
+    "rename_detection": {
+      "_comment": "Entity-level rename matching (config/settings.py's baseline_comparison_rename_detection_enabled/_rename_confidence_threshold) -- an item that disappeared under one identity and reappeared under another (e.g. an accessory relabeled) is reported as Renamed instead of separate Added+Removed, but ONLY when a stable, non-label identity signal (matching selectors/sample_attrs/evidence for components, matching variant_map source+kind for variants) clears min_confidence. There is no label-only fallback: when no stable signal exists on either side, the pair is never classified as a rename, no matter how similar the names look -- it stays exactly as separate Added+Removed. Enabled by default: a below-threshold or no-stable-signal case never hides anything, it only falls back to today's ordinary Added/Removed, so this cannot mask a real change the way baseline_comparison.enabled's own default-off side-effect concern (mode=\"create\" writing a file) can.",
+      "enabled": true,
+      "min_confidence": 0.6
+    }
+  },
+  "accessories": {
+    "_comment": "Native accessory-presentation enhancement (2026-07-19/20, pages/accessories_page.py only \u2014 no shared framework component, no FOVE, no Universal Discovery changes). When true: right after an accessory is added and identified via the existing mesh-diff join (the SAME set-difference already computed for the conflict cross-check \u2014 never a second identification mechanism), its own part ID is resolved via ONE3D.getAccData() and handed to ONE3D.setAccessorieCamera(partId) \u2014 the SAME native mechanism the production site's own accessory-focus interaction uses \u2014 so any failure screenshot shows the accessory the way a real user would see it. Live instrumentation (2026-07-20) confirmed setAccessorieCamera(partId) is NOT a camera-only call: it internally resolves and applies whatever door/panel state, hide/show groups, and camera position the engine's own catalog dictates for that specific part, entirely data-driven by ONE3D \u2014 confirmed via real screenshot comparison to correctly reproduce an interior-reveal presentation (Floor Mat) that the earlier setCamera(name)-only design could not (it left an opaque exterior panel between the camera and the interior). The framework never decides door state or branches on accessory category \u2014 it only supplies the part ID. ONE3D.exitAccessoriesView() is called afterward (confirmed live to be the correct, sufficient native cleanup \u2014 reverts both the camera and the engine's own internal presentation flag in one call) so neither this accessory's own REMOVE step nor the next accessory's ADD inherits a lingering preview state. A screenshot is captured ONLY on an ADD-side failure (a scene-confirmation mismatch or a confirmed conflict-rule defect), taken before the cleanup call so it still shows the native presentation, using the existing ScreenshotCapture primitive and SmartWait.for_canvas_stable() \u2014 never on PASS, never for REMOVE, no new sleeps introduced. ENABLED BY DEFAULT as of 2026-07-20: a dedicated R&D investigation (Production Freeze follow-up, out of freeze scope, no production files touched during the investigation itself) found the real native preview trigger (clicking an accessory's thumbnail before Add) and pixel-diffed a real screenshot of it against setAccessorieCamera(partId)'s post-Add presentation for Floor Mat \u2014 camera framing/distance/angle/zoom/rotation/door-open state were identical (only sub-pixel anti-aliasing noise); the sole non-noise differences (accessory branding text, a seat-texture stipple) are explained by the accessory not yet being added in the native-preview shot, not by any camera/door/rendering mismatch. Set to false to restore the exact pre-2026-07-20 behavior (byte-for-byte) if a regression is ever suspected. Accessories-only \u2014 no other kind (colors/variants/wheels/doors/lights/environments/etc.) reads this flag.",
+    "camera_alignment_enabled": true
+  },
+  "discovery": {
+    "generic_capability_confirmation": {
+      "_comment": "Universal Discovery Increment 2b (discovery/generic_capability_confirmation.py), extended by Increment 4 to also cover 'views'. When true, a generically-discovered feature cluster matching colors/environment/interior/views (never accessories \u2014 excluded pending its own investigation) gets ONE confirmation click, verified via the same multi-channel discovery/verification.py engine already used for generic variant/toggle confirmation; a confirmed candidate is promoted from the existence-only 'feature_cluster' kind to its own 'colors_generic'/'environment_generic'/'interior_generic'/'views_generic' kind, validated by plugins/validators/generic_capability.py instead of the presence-only generic_component.py fallback. Disabled by default: preserves today's exact discovery output byte-for-byte. Structurally NEVER fires during a discovery-only session (ExecutionEngine.understand() called directly) regardless of this flag \u2014 only ExecutionEngine.run()'s own discovery pass can ever trigger it, and only when this is also true.",
+      "enabled": false
+    },
+    "structural_capability_confirmation": {
+      "_comment": "Universal Discovery Increment 4 (discovery/component_classifier.py's _classify_generic). A SEPARATE flag from generic_capability_confirmation.enabled: when true, a discovered 'tabs' or 'galleries' structural component (the only two of dom_scanner.py's seven structural kinds that share the click-index-and-verify shape this mechanism supports) gets the same one-click multi-channel confirmation; on success it is promoted to 'tabs_generic'/'galleries_generic', validated by plugins/validators/generic_capability.py's real click-through-each-item check instead of a single presence check. Disabled by default. Unlike a feature_cluster promotion (which only ever adds a NEW kind), this changes what an EXISTING kind reports \u2014 today 'tabs'/'galleries' always report one PASS-if-present check; confirmed, they report one PASS/FAIL per item \u2014 a more visible behavior change that deserves its own opt-in and should be validated against a real, differently-built site before enabling broadly. Same structural discovery_only gate as generic_capability_confirmation.enabled \u2014 never fires during a discovery-only session regardless of this flag. carousels/sliders/dropdowns/modals/videos are deliberately NOT covered by this flag \u2014 sliders has its own separate flag below; the rest each need a different interaction primitive this platform doesn't have yet.",
+      "enabled": false
+    },
+    "slider_interaction_confirmation": {
+      "_comment": "Universal Discovery Slider Interaction Milestone (discovery/slider_confirmation.py + discovery/component_classifier.py's _classify_generic). A SEPARATE flag from structural_capability_confirmation.enabled: sliders use a fundamentally different confirmation mechanism (read the control's own ground-truth value \u2014 aria-valuenow or the native .value \u2014 before and after a REAL keyboard arrow-key interaction) rather than the click-based multi-channel engine tabs/galleries/colors/environment/interior/views use, because that engine's aria channel never covers aria-valuenow and a bare native .value isn't reflected in any other channel either. When true, a discovered 'sliders' component gets this confirmation; on success it is promoted to 'sliders_generic', validated by plugins/validators/slider_capability.py's real per-item value-change check instead of a single presence check. Disabled by default, same structural discovery_only gate as the other two discovery flags \u2014 never fires during a discovery-only session regardless of this flag. Real keyboard events are used deliberately (not a synthetic .value assignment) to avoid a well-known false-negative risk on React-style controlled inputs, whose overridden value setter can silently ignore a plain property assignment even though the raw DOM property changed.",
+      "enabled": false
+    },
+    "broadened_toggle_detection": {
+      "_comment": "Universal Discovery Increment 3 (discovery/dom_scanner.py + discovery/component_classifier.py's _classify_generic). When true, a third toggle-candidate signal is considered: any clickable-looking element (button/[role=button]/[onclick]/input[type=button]) carrying a title/aria-label but neither tooltip-target nor aria-pressed/role=switch, semantically gated to the same toggle-flavored kinds toggle_generic already reaches (doors/windows/orvm/lights/wheels/hotspots/sunroof). Disabled by default: this widens the candidate net using discovery.feature_vocabulary.infer_semantic_kind(). ORIGINAL CONFIRMED false-positive risk (reproduced live against a local fixture): a page's own unrelated 'Light Mode' theme-switcher button was discovered as a 'lights' candidate and PASSED full validation, since the existing behavioral-confirmation safety net rejects candidates that aren't real two-state controls but cannot reject a real two-state control with the wrong semantics. REMEDIATED (2026-07-19): infer_semantic_kind() now matches whole words, not substrings (fixes 'Highlight'/'Flight'/'Moonlight' false-matching 'light' as a compound-word accident) \u2014 but 'Light Mode' still genuinely contains the standalone word 'light', so word-boundary matching alone cannot resolve that specific ambiguity. A blocklist of 'suspicious' qualifier phrases was designed and rejected on adversarial review (real counter-examples: 'Compare Mode'/'Drive Mode'/'Sound Mode' are legitimate feature names a blanket 'Mode' exclusion would have silently suppressed). Instead: discovery.feature_vocabulary.has_ambiguity_qualifier() flags a co-occurring generic UI qualifier (mode/theme/display/appearance/dark/setting(s)/preference) as a CONFIDENCE modifier only (title-tier confidence drops from 0.5 to 0.3, recorded transparently in the component's selectors as ambiguous_semantic_kind/runtime_api_corroborated) \u2014 never a hard rejection, so a genuinely-named ambiguous feature is still discovered and validated, just flagged lower-confidence rather than silently trusted or silently dropped. discovery.feature_vocabulary.runtime_api_corroborates() optionally restores full title-tier confidence when the runtime API inventory independently suggests a plausibly-matching method (e.g. toggleLights/isLightsOn) \u2014 a no-op booster on sites without a runtime API. Real production-site regression (the authorized MSIL baseline, whose controls all carry tooltip-target) showed zero new candidates and zero effect on pattern-matched kinds, both before and after this remediation. Still keep disabled except for deliberate, monitored evaluation \u2014 the underlying semantic-ambiguity risk is now safely surfaced rather than silently mis-trusted, but a real differently-built site with a genuine title-tier ambiguous candidate has not yet been observed to confirm the confidence-lowering path end-to-end in production.",
+      "enabled": false
+    }
+  },
+  "chrome_options": {
+    "disable_notifications": true,
+    "disable_infobars": true,
+    "disable_extensions": false,
+    "no_sandbox": false,
+    "disable_dev_shm_usage": false,
+    "disable_gpu": false,
+    "log_level": 3
+  }
+}

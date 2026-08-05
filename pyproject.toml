@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucip"
+description = "UCIP — Universal Configurator Intelligence Platform: a Selenium + Python automation platform that validates complex vehicle configurators using multiple independent validation engines."
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "Proprietary" }
+dynamic = ["version", "dependencies"]
+
+[tool.setuptools.dynamic]
+version = { attr = "config.version.__version__" }
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools]
+# Phase 7 (Documentation & Production Freeze, 2026-07-25): added as a
+# standard project-root marker only -- minimal packaging (per the
+# approved Phase 7 decision, docs/PHASE_7_DOCUMENTATION_AND_PRODUCTION_
+# FREEZE_PROPOSAL.md §11.2). No console-script entry points, no PyPI
+# publishing. main.py/launcher.py's own `sys.path.insert(0, ...)`
+# bootstrap is intentionally UNCHANGED -- this project is run from
+# source (`python main.py` / `python launcher.py`), not pip-installed,
+# so this file does not replace that mechanism, only complements it
+# (IDE project-root recognition, `pip install -e .` for anyone who
+# wants an editable install, standard tooling discovery).
+packages = []

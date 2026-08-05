@@ -1,0 +1,166 @@
+{
+  "url": "https://www.nexaexperience.com/configurator/e-vitara",
+  "captured_at": "2026-07-21T07:22:17.331903",
+  "capture_seconds": 2.703,
+  "webgl": {
+    "captured_at": "2026-07-21T07:22:17.331903",
+    "detection": {
+      "present": true,
+      "canvas_count": 1,
+      "webgl_canvas_count": 1,
+      "context_type": "webgl2",
+      "engine": "threejs",
+      "engine_confidence": 0.9
+    },
+    "renderer": {
+      "available": true,
+      "context_type": "webgl2",
+      "vendor": "",
+      "renderer_string": "",
+      "antialias": true,
+      "alpha": true,
+      "preserve_drawing_buffer": false,
+      "max_texture_size": 8192,
+      "max_vertex_attribs": 16,
+      "drawing_buffer_width": 3804,
+      "drawing_buffer_height": 1872,
+      "extension_count": 31,
+      "extensions": [
+        "EXT_clip_control",
+        "EXT_color_buffer_float",
+        "EXT_color_buffer_half_float",
+        "EXT_conservative_depth",
+        "EXT_depth_clamp",
+        "EXT_disjoint_timer_query_webgl2",
+        "EXT_float_blend",
+        "EXT_polygon_offset_clamp",
+        "EXT_texture_compression_bptc",
+        "EXT_texture_compression_rgtc",
+        "EXT_texture_filter_anisotropic",
+        "EXT_texture_mirror_clamp_to_edge",
+        "NV_shader_noperspective_interpolation",
+        "OES_draw_buffers_indexed",
+        "OES_sample_variables",
+        "OES_shader_multisample_interpolation",
+        "OES_texture_float_linear",
+        "OVR_multiview2",
+        "WEBGL_clip_cull_distance",
+        "WEBGL_compressed_texture_astc",
+        "WEBGL_compressed_texture_etc",
+        "WEBGL_compressed_texture_etc1",
+        "WEBGL_compressed_texture_s3tc",
+        "WEBGL_compressed_texture_s3tc_srgb",
+        "WEBGL_debug_renderer_info",
+        "WEBGL_debug_shaders",
+        "WEBGL_lose_context",
+        "WEBGL_multi_draw",
+        "WEBGL_polygon_mode",
+        "WEBGL_stencil_texturing",
+        "GMAN_webgl_memory"
+      ],
+      "draw_calls": 1188,
+      "triangles": 34009685,
+      "geometries": 27,
+      "textures_used": 40,
+      "programs": 41,
+      "stats_source": "threejs_renderer_info"
+    },
+    "scene": {
+      "available": true,
+      "reason": "",
+      "engine": "threejs",
+      "node_count": 33,
+      "light_count": 0,
+      "light_types": [],
+      "camera_count_in_scene": 0
+    },
+    "camera": {
+      "available": true,
+      "reason": "",
+      "engine": "threejs",
+      "camera_count": 1,
+      "camera_names": [
+        "576d88e4-251b-4d85-87d0-a6ece5476e0a"
+      ],
+      "active_camera": {
+        "name": "576d88e4-251b-4d85-87d0-a6ece5476e0a",
+        "position": [
+          -5.4024843517999575,
+          1.352860120122021,
+          7.137923411372993
+        ],
+        "rotation": [
+          -0.07720772552970374,
+          -0.6636716274383645,
+          -0.04761968618581106
+        ],
+        "fov": 20
+      }
+    },
+    "meshes": {
+      "available": true,
+      "reason": "",
+      "count": 25,
+      "names": [
+        "solid",
+        "solid",
+        "transparent",
+        "solidPaint",
+        "solidAnimation",
+        "solid",
+        "solidMirror",
+        "solidLight",
+        "solidAnimationLight",
+        "transparent",
+        "transparentAnimation",
+        "solid",
+        "solidPaint",
+        "solidAnimationPaint",
+        "solidAnimation",
+        "solid",
+        "solidLight",
+        "solidAnimationLight",
+        "solidPhysical",
+        "solidAnimationPhysical",
+        "solidAnimationMirror",
+        "transparent",
+        "transparentAnimation",
+        "2ec78d66-3585-41f5-a5c4-3ae66f9d7586",
+        "buttons"
+      ],
+      "total_vertices": 728773
+    },
+    "materials": {
+      "available": true,
+      "reason": "",
+      "count": 23,
+      "types": [
+        "MeshStandardMaterial",
+        "MeshPhysicalMaterial",
+        "MeshBasicMaterial"
+      ]
+    },
+    "textures": {
+      "available": true,
+      "reason": "",
+      "count": 40,
+      "source": "threejs_renderer_info"
+    },
+    "animations": {
+      "available": false,
+      "reason": "no reachable animation mixer",
+      "clip_count": 0,
+      "playing_count": 0,
+      "clips": []
+    },
+    "runtime": {
+      "fps_estimate": null,
+      "frames_sampled": 0,
+      "fps_source": "unavailable",
+      "js_heap_used_bytes": 157000000,
+      "js_heap_total_bytes": 167000000,
+      "memory_source": "performance.memory (JS heap, not GPU)",
+      "context_lost": false
+    }
+  }
+}
